@@ -4,6 +4,14 @@ A used-car search app. You filter a catalog of model generations and look at the
 
 It ships as **one self-contained HTML file**: download [`releases/car_explorer_v4.html`](releases/car_explorer_v4.html) and double-click it. There's no server and no install. Everything works offline except the photos, which are hotlinked from Wikimedia Commons with credits.
 
+![Gallery view: car photos with verdict, years, drive, 0-60, horsepower and price](media/gallery.jpg)
+
+| Price vs speed | Compare | Phone |
+| --- | --- | --- |
+| ![Price against 0-60 chart, each car a dot with its price range](media/price-vs-speed.jpg) | ![Three cars side by side, best of each row in teal](media/compare.jpg) | ![Gallery on a phone](media/phone-gallery.jpg) |
+
+Car photos in the screenshots and the app are from Wikimedia Commons, credited in the app.
+
 ## Status: early
 
 - The catalog is **33 cars**, picked for one buyer's plan: midsize and full-size sedans and liftbacks, model years 2008 to 2021.
