@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "make": {
+        "type": "string"
+      },
+      "model": {
+        "type": "string"
+      },
+      "gen": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "years": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "integer",
+            "minimum": 1950,
+            "maximum": 2100
+          },
+          {
+            "type": "integer",
+            "minimum": 1950,
+            "maximum": 2100
+          }
+        ],
+        "items": false,
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "body": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": ["sedan", "liftback", "coupe", "hatchback", "wagon", "convertible", "suv", "truck", "van"]
+        }
+      },
+      "seat": {
+        "type": "string",
+        "enum": ["Huge", "Big", "Normal", "Small", "Tiny"]
+      },
+      "variants": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "engine": {
+              "type": "string"
+            },
+            "hp": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "tq": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "trans": {
+              "type": "string"
+            },
+            "drive": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["FWD", "RWD", "AWD"]
+              }
+            },
+            "z60": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "items": false,
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "mpg": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "items": false,
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": ["hp", "tq", "drive", "z60", "mpg"],
+          "additionalProperties": false
+        }
+      },
+      "price": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "items": false,
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "carplay": {
+        "type": "string"
+      },
+      "tier": {
+        "type": "string",
+        "enum": ["auto", "reviewed", "deep"]
+      },
+      "verdict": {
+        "anyOf": [
+          {
+            "type": "string",
+            "enum": ["strong", "good", "conditional"]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "proof": {
+        "type": ["string", "null"]
+      },
+      "deduct": {
+        "type": ["string", "null"]
+      },
+      "note": {
+        "type": ["string", "null"]
+      },
+      "flags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "presets": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "research": {
+        "type": ["string", "null"]
+      },
+      "sourceNames": {
+        "type": "object",
+        "properties": {
+          "epa": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "nhtsa": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "required": ["id", "make", "model", "gen", "name", "years", "body", "seat", "variants", "price", "carplay", "tier", "verdict", "proof", "deduct", "note", "flags", "presets", "research"],
+    "additionalProperties": false
+  }
+}

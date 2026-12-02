@@ -1,0 +1,6 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["data/cars/*.json"], "url": "./data/cars.schema.json" }
+  ],
+  "files.eol": "\n"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "accord16",
+    "make": "Honda",
+    "model": "Accord",
+    "gen": "9th",
+    "name": "Honda Accord EX-L or Touring V6",
+    "years": [2016, 2017],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 278,
+        "tq": 252,
+        "drive": ["FWD"],
+        "z60": [5.6, 6],
+        "mpg": [21, 34]
+      }
+    ],
+    "price": [12, 17],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Timing belt and water pump at ~100k or 7 years; normal oil use",
+    "deduct": "$900–1,300",
+    "note": "Best all-round daily: quick, roomy, factory CarPlay.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "accord13",
+    "make": "Honda",
+    "model": "Accord",
+    "gen": "9th",
+    "name": "Honda Accord EX-L V6",
+    "years": [2013, 2015],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 278,
+        "tq": 252,
+        "drive": ["FWD"],
+        "z60": [5.6, 6],
+        "mpg": [21, 34]
+      }
+    ],
+    "price": [9, 13],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "Timing belt at ~100k; listen for a grinding starter (bulletin on 2013–15 V6 autos)",
+    "deduct": "$900–1,300",
+    "note": "Same engine as the 2016–17 for less; prefer 2015.",
+    "flags": [],
+    "presets": {
+      "mo": ["A", "D"]
+    },
+    "research": null
+  },
+  {
+    "id": "accord11",
+    "make": "Honda",
+    "model": "Accord",
+    "gen": "8th",
+    "name": "Honda Accord EX-L V6",
+    "years": [2011, 2012],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 271,
+        "tq": 254,
+        "drive": ["FWD"],
+        "z60": [6, 6.4],
+        "mpg": [20, 30]
+      }
+    ],
+    "price": [7, 10],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Check oil use carefully (VCM era); timing belt records",
+    "deduct": "$900–1,300",
+    "note": "Cheapest V6 Accord; this generation has the most oil-use reports.",
+    "flags": [],
+    "presets": {
+      "mo": ["A"]
+    },
+    "research": null
+  },
+  {
+    "id": "accord18",
+    "make": "Honda",
+    "model": "Accord",
+    "gen": "10th",
+    "name": "Honda Accord EX-L or Touring 2.0T",
+    "years": [2018, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 252,
+        "tq": 273,
+        "drive": ["FWD"],
+        "z60": [5.5, 5.8],
+        "mpg": [22, 32]
+      }
+    ],
+    "price": [17, 23],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "Fuel pump recall done; 10-speed fluid about every 30k",
+    "deduct": "$200–400",
+    "note": "About 40 in. of rear legroom and strong low-end torque.",
+    "flags": [],
+    "presets": {
+      "mo": ["D", "F"]
+    },
+    "research": null
+  }
+]

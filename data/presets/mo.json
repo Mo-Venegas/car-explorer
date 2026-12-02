@@ -1,0 +1,45 @@
+{
+  "name": "Mo's plan",
+  "roles": {
+    "A": {
+      "name": "Path A daily",
+      "desc": "A cheap V6 daily beside a fixed Camaro. Aim near $8k.",
+      "filterLabel": "Path A daily (cheap, beside the Camaro)"
+    },
+    "D": {
+      "name": "Path D daily",
+      "desc": "One sensible, quick car after selling both. Roughly $10–17k.",
+      "filterLabel": "Path D daily (one sensible car)"
+    },
+    "F": {
+      "name": "Fun one-car",
+      "desc": "Replaces both cars with real speed and a usable back seat.",
+      "filterLabel": "Fun one-car (replaces both)"
+    }
+  },
+  "reference": {
+    "mazda3": {
+      "name": "Your Mazda3 S",
+      "short": "Mazda3",
+      "hp": 160,
+      "tq": 150,
+      "z60": [7.6, 8.0],
+      "mpg": [22, 29],
+      "drive": "FWD",
+      "seat": "Small",
+      "carplay": "No"
+    },
+    "camaro": {
+      "name": "Your Camaro Z28",
+      "short": "Camaro",
+      "hp": 275,
+      "tq": 325,
+      "z60": [5.8, 6.2],
+      "mpg": [17, 25],
+      "drive": "RWD",
+      "seat": "Tiny",
+      "carplay": "No"
+    }
+  },
+  "compareDefault": ["accord16", "camry15", "genesis"]
+}

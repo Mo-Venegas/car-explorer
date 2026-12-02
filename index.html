@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Car Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Which car does which job</h1>
+    <p class="sub" id="sub"></p>
+  </header>
+  <nav class="views" role="tablist" id="views"></nav>
+  <div class="bar2"><span><button class="ftoggle" id="ftoggle" aria-expanded="false" aria-controls="fpanel">Filters</button> <span class="count" id="count" aria-live="polite"></span></span>
+    <label>Sort by <select id="sort" aria-label="Sort cars"></select></label></div>
+  <div class="pills" id="pills"></div>
+  <div class="layout" id="layout"><aside class="fpanel" id="fpanel" aria-label="Filters"></aside><main id="main"></main></div>
+  <p class="foot">Prices are approximate Florida asking-price estimates. Specs, 0–60 times and mpg are approximate published figures from memory, not freshly sourced. Verdicts assume you buy a car with records; the Upkeep view lists the proof to ask for. Photos come from Wikimedia Commons under the licenses credited on each one; they match the model years by file name, but the exact trim pictured may differ. Interior photos were only found for some cars, so the rest link to an image search. Photos need an internet connection. Your decision plan (fix gate and paths) lives in the Car Decision Guide v3.</p>
+</div>
+<dialog id="dlg"></dialog>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+{
+  "source": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+  "pulled": "2026-10-11",
+  "cars": {
+    "regal14": {
+      "epaIds": [34177, 34179, 34283, 34998, 35003, 35005, 36454, 36455, 36456, 37487, 37923],
+      "years": [2014, 2015, 2016, 2017],
+      "mpg": {
+        "city": [19, 21],
+        "hwy": [27, 29],
+        "comb": [22, 24]
+      },
+      "drive": ["AWD", "FWD"],
+      "trans": ["Automatic (S6)", "Manual 6-spd"],
+      "fuel": ["Premium Gasoline", "Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "regal11": {
+      "epaIds": [31008, 31009, 31359, 31360, 31739, 31742, 32185, 32536, 32537, 32538, 32704, 33081],
+      "years": [2011, 2012, 2013],
+      "mpg": {
+        "city": [18, 19],
+        "hwy": [26, 29],
+        "comb": [21, 22]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)", "Manual 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "regalsb": {
+      "epaIds": [39506, 39507, 40562, 40698, 41557, 41558],
+      "years": [2018, 2019, 2020],
+      "mpg": {
+        "city": [21, 22],
+        "hwy": [29, 32],
+        "comb": [24, 26]
+      },
+      "drive": ["AWD", "FWD"],
+      "trans": ["Automatic (S8)", "Automatic (S9)"],
+      "fuel": ["Premium Gasoline"],
+      "vclass": ["Large Cars", "Midsize Cars"]
+    },
+    "regalgs": {
+      "epaIds": [39593, 40413, 41647],
+      "years": [2018, 2019, 2020],
+      "mpg": {
+        "city": [19, 19],
+        "hwy": [27, 27],
+        "comb": [22, 22]
+      },
+      "drive": ["AWD"],
+      "trans": ["Automatic (S9)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars", "Midsize Cars"]
+    },
+    "lacrosse": {
+      "epaIds": [37921, 37922, 39291, 39293, 40238, 40412],
+      "years": [2017, 2018, 2019],
+      "mpg": {
+        "city": [20, 21],
+        "hwy": [29, 31],
+        "comb": [23, 25]
+      },
+      "drive": ["AWD", "FWD"],
+      "trans": ["Automatic (S8)", "Automatic (S9)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "cts": {
+      "epaIds": [33840, 33841, 33842, 34434, 35007, 35222, 36747, 36899, 37770, 37771, 38916, 38921, 40415, 40418],
+      "years": [2014, 2015, 2016, 2017, 2018, 2019],
+      "mpg": {
+        "city": [18, 20],
+        "hwy": [26, 30],
+        "comb": [21, 24]
+      },
+      "drive": ["AWD", "RWD"],
+      "trans": ["Automatic (S6)", "Automatic (S8)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "impala16": {
+      "epaIds": [36321, 36473, 36474, 37495, 37777, 38824, 38825, 40197, 40198, 41745, 41746],
+      "years": [2016, 2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [18, 19],
+        "hwy": [28, 29],
+        "comb": [21, 22]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)", "Automatic 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "impala14": {
+      "epaIds": [33854, 33951, 33979, 35023, 35024, 35026],
+      "years": [2014, 2015],
+      "mpg": {
+        "city": [18, 19],
+        "hwy": [28, 29],
+        "comb": [21, 22]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)", "Automatic 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "malibu": {
+      "epaIds": [37138, 38096, 38850],
+      "years": [2016, 2017, 2018],
+      "mpg": {
+        "city": [22, 22],
+        "hwy": [32, 33],
+        "comb": [26, 26]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S8)", "Automatic 9-spd"],
+      "fuel": ["Premium Gasoline", "Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "fusion": {
+      "epaIds": [37381, 37402, 39296, 39297, 40701, 40705, 41799, 41800],
+      "years": [2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [20, 21],
+        "hwy": [29, 31],
+        "comb": [23, 25]
+      },
+      "drive": ["AWD", "FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "fusionsport": {
+      "epaIds": [37620, 39299, 40702],
+      "years": [2017, 2018, 2019],
+      "mpg": {
+        "city": [17, 17],
+        "hwy": [26, 26],
+        "comb": [20, 20]
+      },
+      "drive": ["AWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "sho": {
+      "epaIds": [32233, 33677, 35027, 37172, 38483, 39662, 40781],
+      "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019],
+      "mpg": {
+        "city": [16, 17],
+        "hwy": [24, 25],
+        "comb": [19, 20]
+      },
+      "drive": ["AWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "g80": {
+      "epaIds": [37389, 37390, 38577, 38578, 40061, 40106, 41426, 41427],
+      "years": [2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [16, 19],
+        "hwy": [24, 28],
+        "comb": [19, 22]
+      },
+      "drive": ["AWD", "RWD"],
+      "trans": ["Automatic (S8)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "accord16": {
+      "epaIds": [36847, 36848, 36849, 37621, 37622, 37623],
+      "years": [2016, 2017],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [32, 33],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)", "Automatic 6-spd", "Manual 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "accord13": {
+      "epaIds": [33172, 33173, 33174, 34314, 34315, 34346, 35548, 35549, 35550],
+      "years": [2013, 2014, 2015],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [31, 34],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)", "Automatic 6-spd", "Manual 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "accord11": {
+      "epaIds": [30686, 31789],
+      "years": [2011, 2012],
+      "mpg": {
+        "city": [20, 20],
+        "hwy": [30, 30],
+        "comb": [23, 23]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic 5-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "accord18": {
+      "epaIds": [39751, 39754, 39755, 40874, 40892, 40893, 42064, 42072, 42073],
+      "years": [2018, 2019, 2020],
+      "mpg": {
+        "city": [22, 23],
+        "hwy": [32, 34],
+        "comb": [26, 27]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S10)", "Automatic 10-spd", "Manual 6-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars", "Midsize Cars"]
+    },
+    "genesis": {
+      "epaIds": [32791, 34563],
+      "years": [2013, 2014],
+      "mpg": {
+        "city": [18, 18],
+        "hwy": [27, 28],
+        "comb": [21, 22]
+      },
+      "drive": ["RWD"],
+      "trans": ["Automatic 8-spd"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "cadenza": {
+      "epaIds": [37830, 39758, 40143, 42440],
+      "years": [2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [20, 20],
+        "hwy": [27, 28],
+        "comb": [23, 23]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S8)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "stinger2": {
+      "epaIds": [39718, 39719, 40485, 40486, 41597, 41598, 42777, 42778],
+      "years": [2018, 2019, 2020, 2021],
+      "mpg": {
+        "city": [21, 22],
+        "hwy": [29, 29],
+        "comb": [24, 25]
+      },
+      "drive": ["AWD", "RWD"],
+      "trans": ["Automatic (S8)"],
+      "fuel": ["Premium Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "stingergt": {
+      "epaIds": [39716, 39717, 40487, 40488, 41599, 41600, 42779, 42780],
+      "years": [2018, 2019, 2020, 2021],
+      "mpg": {
+        "city": [17, 17],
+        "hwy": [25, 25],
+        "comb": [20, 20]
+      },
+      "drive": ["AWD", "RWD"],
+      "trans": ["Automatic (S8)"],
+      "fuel": ["Premium Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "optima": {
+      "epaIds": [34912, 37001, 37002, 38209, 38705, 40337, 41465],
+      "years": [2015, 2016, 2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [20, 22],
+        "hwy": [30, 31],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Large Cars", "Midsize Cars"]
+    },
+    "es350": {
+      "epaIds": [32710, 34482, 35717, 36750, 38110, 39540],
+      "years": [2013, 2014, 2015, 2016, 2017, 2018],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [30, 31],
+        "comb": [24, 24]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "gs350": {
+      "epaIds": [32209, 32210, 34483, 34517, 35777, 35778],
+      "years": [2013, 2014, 2015],
+      "mpg": {
+        "city": [19, 19],
+        "hwy": [26, 29],
+        "comb": [21, 23]
+      },
+      "drive": ["AWD", "RWD"],
+      "trans": ["Automatic (S6)", "Automatic (S8)"],
+      "fuel": ["Premium Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "mkz": {
+      "epaIds": [37627, 37628, 39432, 39433, 40716, 40717, 41806, 41807],
+      "years": [2017, 2018, 2019, 2020],
+      "mpg": {
+        "city": [17, 18],
+        "hwy": [26, 27],
+        "comb": [20, 21]
+      },
+      "drive": ["AWD", "FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "m6turbo": {
+      "epaIds": [39847, 41265, 42305, 43301],
+      "years": [2018, 2019, 2020, 2021],
+      "mpg": {
+        "city": [23, 23],
+        "hwy": [31, 31],
+        "comb": [26, 26]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "m6v6": {
+      "epaIds": [25502, 28639, 30666, 31225, 32231],
+      "years": [2009, 2010, 2011, 2012, 2013],
+      "mpg": {
+        "city": [17, 18],
+        "hwy": [25, 27],
+        "comb": [20, 21]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "g8": {
+      "epaIds": [25112, 25531],
+      "years": [2008, 2009],
+      "mpg": {
+        "city": [15, 15],
+        "hwy": [24, 24],
+        "comb": [18, 18]
+      },
+      "drive": ["RWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Premium Gasoline", "Regular Gasoline"],
+      "vclass": ["Large Cars"]
+    },
+    "legacy": {
+      "epaIds": [35128, 36407, 37430, 38854, 40374],
+      "years": [2015, 2016, 2017, 2018, 2019],
+      "mpg": {
+        "city": [20, 20],
+        "hwy": [28, 28],
+        "comb": [23, 23]
+      },
+      "drive": ["AWD"],
+      "trans": ["Automatic (AV-S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "camry12": {
+      "epaIds": [31766, 33377, 34292],
+      "years": [2012, 2013, 2014],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [30, 30],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "camry15": {
+      "epaIds": [35735, 36798, 37534],
+      "years": [2015, 2016, 2017],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [30, 30],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "camry18": {
+      "epaIds": [38881, 38882, 40606, 40607, 42011, 42012, 42018],
+      "years": [2018, 2019, 2020],
+      "mpg": {
+        "city": [22, 22],
+        "hwy": [31, 33],
+        "comb": [25, 26]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S8)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    },
+    "avalon": {
+      "epaIds": [33348, 33376, 34487, 34488, 35891, 37105, 38294, 38787],
+      "years": [2013, 2014, 2015, 2016, 2017, 2018],
+      "mpg": {
+        "city": [21, 21],
+        "hwy": [30, 30],
+        "comb": [24, 25]
+      },
+      "drive": ["FWD"],
+      "trans": ["Automatic (S6)"],
+      "fuel": ["Regular Gasoline"],
+      "vclass": ["Midsize Cars"]
+    }
+  }
+}

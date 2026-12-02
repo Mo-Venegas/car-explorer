@@ -1,0 +1,30 @@
+{
+  "name": "car-explorer",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Used-car search app that builds to one self-contained HTML file.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "catalog": "node scripts/build-catalog.ts",
+    "dev": "npm run catalog && vite",
+    "build": "npm run catalog && vite build",
+    "release": "npm run build && node scripts/release.ts",
+    "pull:epa": "node scripts/pull-epa.ts",
+    "pull:nhtsa": "node scripts/pull-nhtsa.ts",
+    "discover": "node scripts/discover.ts",
+    "typecheck": "npm run catalog && tsc --noEmit",
+    "test": "npm run build && playwright test",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "@types/node": "^24.12.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.7",
+    "vite-plugin-singlefile": "^2.3.3",
+    "zod": "^4.6.0"
+  }
+}

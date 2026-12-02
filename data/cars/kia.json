@@ -1,0 +1,130 @@
+[
+  {
+    "id": "cadenza",
+    "make": "Kia",
+    "model": "Cadenza",
+    "gen": "YG",
+    "name": "Kia Cadenza Limited",
+    "years": [2017, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.3 V6",
+        "hp": 290,
+        "tq": 253,
+        "drive": ["FWD"],
+        "z60": [6.2, 6.6],
+        "mpg": [20, 28]
+      }
+    ],
+    "price": [14, 20],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes",
+    "deduct": "Varies",
+    "note": "Sleeper value; plush and quiet.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "stinger2",
+    "make": "Kia",
+    "model": "Stinger",
+    "gen": "CK",
+    "name": "Kia Stinger 2.0T",
+    "years": [2018, 2021],
+    "body": ["liftback"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 255,
+        "tq": 260,
+        "drive": ["RWD"],
+        "z60": [6, 6.6],
+        "mpg": [22, 29]
+      }
+    ],
+    "price": [16, 22],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes",
+    "deduct": "Varies",
+    "note": "Rear-drive liftback without the twin-turbo cost.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  },
+  {
+    "id": "stingergt",
+    "make": "Kia",
+    "model": "Stinger",
+    "gen": "CK",
+    "name": "Kia Stinger GT",
+    "years": [2018, 2021],
+    "body": ["liftback"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "3.3T V6",
+        "hp": 365,
+        "tq": 376,
+        "drive": ["RWD", "AWD"],
+        "z60": [4.6, 5],
+        "mpg": [19, 25]
+      }
+    ],
+    "price": [20, 28],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes; stock tune",
+    "deduct": "Varies",
+    "note": "Fastest car here; over budget.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  },
+  {
+    "id": "optima",
+    "make": "Kia",
+    "model": "Optima",
+    "gen": "TF/JF",
+    "name": "Kia Optima SX or Hyundai Sonata 2.0T",
+    "years": [2015, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 245,
+        "tq": 260,
+        "drive": ["FWD"],
+        "z60": [6.2, 6.8],
+        "mpg": [22, 32]
+      }
+    ],
+    "price": [10, 16],
+    "carplay": "2016+",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Engine recall work done; coverage confirmed with a dealer",
+    "deduct": "Dealer matter",
+    "note": "Cheap and quick; engine recall history.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  }
+]

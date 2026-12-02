@@ -1,0 +1,35 @@
+[
+  {
+    "id": "legacy",
+    "make": "Subaru",
+    "model": "Legacy",
+    "gen": "BN",
+    "name": "Subaru Legacy 3.6R Limited",
+    "years": [2015, 2019],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.6 H6",
+        "hp": 256,
+        "tq": 247,
+        "drive": ["AWD"],
+        "z60": [6.2, 6.6],
+        "mpg": [20, 29]
+      }
+    ],
+    "price": [12, 18],
+    "carplay": "2017+",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "CVT fluid changed by ~60k",
+    "deduct": "$200–400",
+    "note": "AWD flat-six; the CVT feels less punchy than the numbers.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null,
+    "sourceNames": { "epa": ["Legacy", "Legacy AWD"] }
+  }
+]

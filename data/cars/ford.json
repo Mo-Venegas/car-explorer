@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fusion",
+    "make": "Ford",
+    "model": "Fusion",
+    "gen": "2nd",
+    "name": "Ford Fusion Titanium 2.0T",
+    "years": [2017, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 245,
+        "tq": 275,
+        "drive": ["FWD"],
+        "z60": [6.8, 7.2],
+        "mpg": [22, 31]
+      }
+    ],
+    "price": [11, 17],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "No coolant loss or misfire history",
+    "deduct": "Varies",
+    "note": "Comfortable and loaded; the slowest turbo here.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "fusionsport",
+    "make": "Ford",
+    "model": "Fusion",
+    "gen": "2nd",
+    "name": "Ford Fusion Sport",
+    "years": [2017, 2019],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.7T V6",
+        "hp": 325,
+        "tq": 380,
+        "drive": ["AWD"],
+        "z60": [5.1, 5.4],
+        "mpg": [17, 26]
+      }
+    ],
+    "price": [14, 20],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Clean records; stock tune; healthy turbos",
+    "deduct": "$1,500–3,000",
+    "note": "Sleeper fast family sedan.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  },
+  {
+    "id": "sho",
+    "make": "Ford",
+    "model": "Taurus",
+    "gen": "6th",
+    "name": "Ford Taurus SHO",
+    "years": [2013, 2019],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5T V6",
+        "hp": 365,
+        "tq": 350,
+        "drive": ["AWD"],
+        "z60": [5.2, 5.6],
+        "mpg": [17, 24]
+      }
+    ],
+    "price": [12, 20],
+    "carplay": "2016+",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Internal water pump replaced, or budget it",
+    "deduct": "$1,500–3,000",
+    "note": "Very large; huge power for the money.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "camry12",
+    "make": "Toyota",
+    "model": "Camry",
+    "gen": "XV50",
+    "name": "Toyota Camry SE or XLE V6",
+    "years": [2012, 2014],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 268,
+        "tq": 248,
+        "drive": ["FWD"],
+        "z60": [5.8, 6.2],
+        "mpg": [21, 31]
+      }
+    ],
+    "price": [8, 12],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Water pump around 100–120k; check for leaks",
+    "deduct": "$500–900",
+    "note": "Best Path A value; XLE brings leather and sunroof.",
+    "flags": [],
+    "presets": {
+      "mo": ["A", "D"]
+    },
+    "research": null
+  },
+  {
+    "id": "camry15",
+    "make": "Toyota",
+    "model": "Camry",
+    "gen": "XV50",
+    "name": "Toyota Camry XSE V6",
+    "years": [2015, 2017],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 268,
+        "tq": 248,
+        "drive": ["FWD"],
+        "z60": [5.8, 6.2],
+        "mpg": [21, 31]
+      }
+    ],
+    "price": [11, 16],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Water pump around 100–120k",
+    "deduct": "$500–900",
+    "note": "Sportier suspension; engine commonly reaches 200k+.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "camry18",
+    "make": "Toyota",
+    "model": "Camry",
+    "gen": "XV70",
+    "name": "Toyota Camry XSE or XLE V6",
+    "years": [2018, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 301,
+        "tq": 267,
+        "drive": ["FWD"],
+        "z60": [5.6, 5.9],
+        "mpg": [22, 33]
+      }
+    ],
+    "price": [20, 27],
+    "carplay": "2019+",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Normal Toyota upkeep; drive it in traffic to check 8-speed manners",
+    "deduct": "Varies",
+    "note": "Quickest Toyota here; over budget.",
+    "flags": [],
+    "presets": {
+      "mo": ["D", "F"]
+    },
+    "research": null
+  },
+  {
+    "id": "avalon",
+    "make": "Toyota",
+    "model": "Avalon",
+    "gen": "XX40",
+    "name": "Toyota Avalon Touring or Limited",
+    "years": [2013, 2018],
+    "body": ["sedan"],
+    "seat": "Huge",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 268,
+        "tq": 248,
+        "drive": ["FWD"],
+        "z60": [6, 6.4],
+        "mpg": [21, 31]
+      }
+    ],
+    "price": [13, 20],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Water pump around 100–120k",
+    "deduct": "$500–900",
+    "note": "Biggest back seat on the list; large car.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  }
+]

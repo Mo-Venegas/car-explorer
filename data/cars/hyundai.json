@@ -1,0 +1,34 @@
+[
+  {
+    "id": "genesis",
+    "make": "Hyundai",
+    "model": "Genesis",
+    "gen": "BH",
+    "name": "Hyundai Genesis 3.8 (RWD)",
+    "years": [2013, 2014],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.8 V6",
+        "hp": 333,
+        "tq": 291,
+        "drive": ["RWD"],
+        "z60": [5.7, 6.1],
+        "mpg": [18, 28]
+      }
+    ],
+    "price": [8, 12],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "Check for trunk leaks and cold chain rattle; skip 2012",
+    "deduct": "$500–2,000",
+    "note": "Most power per dollar on the list.",
+    "flags": [],
+    "presets": {
+      "mo": ["A", "F"]
+    },
+    "research": null
+  }
+]

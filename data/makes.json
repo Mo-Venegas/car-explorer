@@ -1,0 +1,16 @@
+{
+  "Buick": { "origin": "US" },
+  "Cadillac": { "origin": "US" },
+  "Chevrolet": { "origin": "US" },
+  "Ford": { "origin": "US" },
+  "Genesis": { "origin": "Korea" },
+  "Honda": { "origin": "Japan" },
+  "Hyundai": { "origin": "Korea" },
+  "Kia": { "origin": "Korea" },
+  "Lexus": { "origin": "Japan" },
+  "Lincoln": { "origin": "US" },
+  "Mazda": { "origin": "Japan" },
+  "Pontiac": { "origin": "US" },
+  "Subaru": { "origin": "Japan" },
+  "Toyota": { "origin": "Japan" }
+}

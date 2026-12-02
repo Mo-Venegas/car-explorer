@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Car Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f5;--panel:#ffffff;--ink:#1b2430;--muted:#566173;--line:#d5dbe4;--chip:#e2e7ee;
+  --amber:#b56b00;--teal:#0d7774;--red:#b03838;--ref:#6a4fc0;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#151c26;--panel:#1d2633;--ink:#e8edf3;--muted:#9aa6b5;--line:#2e3b4c;--chip:#27323f;
+    --amber:#f2a93b;--teal:#3cc4bd;--red:#e57373;--ref:#a98ff0;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#151c26;--panel:#1d2633;--ink:#e8edf3;--muted:#9aa6b5;--line:#2e3b4c;--chip:#27323f;
+  --amber:#f2a93b;--teal:#3cc4bd;--red:#e57373;--ref:#a98ff0;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.cond{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 56px}
+h1{font:700 clamp(2.1rem,7vw,3.4rem)/1 "Barlow Condensed","Arial Narrow",sans-serif;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:64ch}
+nav.views{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:14px}
+nav.views button{font:600 1.1rem "Barlow Condensed","Arial Narrow",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:8px 10px;cursor:pointer;white-space:nowrap}
+nav.views button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--amber)}
+.filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:18px;font-size:.92rem}
+.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--muted);padding:4px 10px;border-radius:6px;font:inherit;cursor:pointer}
+.seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.18)}
+label.tog{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+input[type=range]{accent-color:var(--amber);vertical-align:middle}
+select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 6px;max-width:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.empty{color:var(--muted);padding:24px 0}
+
+.roles{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.role{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 14px 4px}
+.role h2{font:700 1.6rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin:0}
+.role p.d{color:var(--muted);margin:4px 0 12px;font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0 0 10px}
+.stats div{background:var(--bg);border-radius:8px;padding:7px 9px}
+.stats dt{font-size:.78rem;color:var(--muted)}
+.stats dd{margin:0;font:600 1.2rem/1.2 "Barlow Condensed","Arial Narrow",sans-serif}
+.row{display:grid;grid-template-columns:10px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 2px;color:inherit;font:inherit;cursor:pointer}
+.row:hover .nm{text-decoration:underline}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%}
+.t-s{background:var(--teal)}.t-g{background:var(--amber)}.t-c{background:var(--red)}
+.nm{font-weight:600;line-height:1.25}
+.yr{color:var(--muted);font-size:.85rem}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-size:.88rem;color:var(--muted);white-space:nowrap}
+.num b{font:600 1.15rem "Barlow Condensed","Arial Narrow",sans-serif;color:var(--ink)}
+.flag{font-size:.74rem;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:4px;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--muted);margin:0 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:14px;height:3px;border-radius:2px}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:16px}
+.panel h2{font:700 1.5rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin:0 0 4px}
+.panel p.d{color:var(--muted);margin:0 0 12px;font-size:.92rem}
+.axis{display:grid;grid-template-columns:minmax(150px,250px) 1fr;gap:10px;font-size:.78rem;color:var(--muted)}
+.axis .ticks{display:flex;justify-content:space-between}
+.srow{display:grid;grid-template-columns:minmax(150px,250px) 1fr;gap:10px;align-items:center;padding:4px 0;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.srow .lab{font-size:.88rem;line-height:1.2}
+.srow .lab small{color:var(--muted)}
+.track{position:relative;height:16px;background:var(--chip);border-radius:4px}
+.bar{position:absolute;top:3px;bottom:3px;border-radius:3px}
+.mark{position:absolute;top:-3px;bottom:-3px;width:2px}
+.m3{background:var(--ref)}.cam{background:var(--ink);opacity:.55}
+@media (max-width:620px){.srow,.axis{grid-template-columns:1fr}.axis .sp{display:none}}
+svg text{fill:var(--muted);font-size:12px;font-family:Barlow,system-ui,sans-serif}
+svg .grid{stroke:var(--line)}
+svg circle{cursor:pointer;stroke:var(--panel);stroke-width:1.5}
+
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font:600 1rem "Barlow Condensed","Arial Narrow",sans-serif;color:var(--muted);white-space:nowrap}
+th button{all:unset;cursor:pointer}
+th button:focus-visible{outline:2px solid var(--amber)}
+td.best{color:var(--teal);font-weight:600}
+td a,td .lnk{color:inherit;text-decoration:underline;cursor:pointer;background:none;border:0;font:inherit;padding:0;text-align:left}
+.cmpsel{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+.card h3{margin:0 0 6px;font:600 1.15rem/1.2 "Barlow Condensed","Arial Narrow",sans-serif}
+.card dl{margin:0;font-size:.9rem}.card dt{color:var(--muted);font-size:.8rem;margin-top:6px}.card dd{margin:0}
+
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);max-width:560px;width:calc(100% - 24px);padding:18px}
+dialog::backdrop{background:rgba(10,15,25,.55)}
+dialog h2{font:700 1.7rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin:0 0 2px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.kv div{background:var(--bg);border-radius:8px;padding:7px 9px}
+.kv dt{font-size:.78rem;color:var(--muted)}.kv dd{margin:0;font:600 1.15rem "Barlow Condensed","Arial Narrow",sans-serif}
+.close{float:right;background:var(--chip);border:0;color:var(--ink);border-radius:6px;padding:4px 10px;font:inherit;cursor:pointer}
+.foot{color:var(--muted);font-size:.82rem;margin-top:28px;max-width:72ch}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Which car does which job</h1>
+    <p class="sub" id="sub"></p>
+  </header>
+  <nav class="views" role="tablist" id="views"></nav>
+  <div class="filters" id="filters"></div>
+  <main id="main"></main>
+  <p class="foot">Prices are approximate Florida asking-price estimates. Specs, 0–60 times and mpg are approximate published figures from memory, not freshly sourced. Verdicts assume you buy a car with records; the Upkeep view lists the proof to ask for. Your decision plan (fix gate and paths) lives in the Car Decision Guide v3.</p>
+</div>
+<dialog id="dlg"></dialog>
+
+<script>
+const C=[
+{id:'accord16',n:'Honda Accord EX-L or Touring V6',y:'2016–17',b:'Honda',d:'FWD',hp:278,tq:252,z:[5.6,6.0],m:[21,34],p:[12,17],t:'s',r:['D'],cp:'Factory',rs:'Big',up:'Timing belt and water pump at ~100k or 7 years; normal oil use',dd:'$900–1,300',note:'Best all-round daily: quick, roomy, factory CarPlay.'},
+{id:'accord13',n:'Honda Accord EX-L V6',y:'2013–15',b:'Honda',d:'FWD',hp:278,tq:252,z:[5.6,6.0],m:[21,34],p:[9,13],t:'g',r:['A','D'],cp:'No',rs:'Big',up:'Timing belt at ~100k; listen for a grinding starter (bulletin on 2013–15 V6 autos)',dd:'$900–1,300',note:'Same engine as the 2016–17 for less; prefer 2015.'},
+{id:'accord11',n:'Honda Accord EX-L V6',y:'2011–12',b:'Honda',d:'FWD',hp:271,tq:254,z:[6.0,6.4],m:[20,30],p:[7,10],t:'c',r:['A'],cp:'No',rs:'Big',up:'Check oil use carefully (VCM era); timing belt records',dd:'$900–1,300',note:'Cheapest V6 Accord; this generation has the most oil-use reports.'},
+{id:'accord18',n:'Honda Accord EX-L or Touring 2.0T',y:'2018–20',b:'Honda',d:'FWD',hp:252,tq:273,z:[5.5,5.8],m:[22,32],p:[17,23],t:'g',r:['D','F'],cp:'Factory',rs:'Big',up:'Fuel pump recall done; 10-speed fluid about every 30k',dd:'$200–400',note:'About 40 in. of rear legroom and strong low-end torque.'},
+{id:'camry12',n:'Toyota Camry SE or XLE V6',y:'2012–14',b:'Toyota',d:'FWD',hp:268,tq:248,z:[5.8,6.2],m:[21,31],p:[8,12],t:'s',r:['A','D'],cp:'No',rs:'Big',up:'Water pump around 100–120k; check for leaks',dd:'$500–900',note:'Best Path A value; XLE brings leather and sunroof.'},
+{id:'camry15',n:'Toyota Camry XSE V6',y:'2015–17',b:'Toyota',d:'FWD',hp:268,tq:248,z:[5.8,6.2],m:[21,31],p:[11,16],t:'s',r:['D'],cp:'No',rs:'Big',up:'Water pump around 100–120k',dd:'$500–900',note:'Sportier suspension; engine commonly reaches 200k+.'},
+{id:'camry18',n:'Toyota Camry XSE or XLE V6',y:'2018–20',b:'Toyota',d:'FWD',hp:301,tq:267,z:[5.6,5.9],m:[22,33],p:[20,27],t:'s',r:['D','F'],cp:'2019+',rs:'Big',up:'Normal Toyota upkeep; drive it in traffic to check 8-speed manners',dd:'Varies',note:'Quickest Toyota here; over budget.'},
+{id:'avalon',n:'Toyota Avalon Touring or Limited',y:'2013–18',b:'Toyota',d:'FWD',hp:268,tq:248,z:[6.0,6.4],m:[21,31],p:[13,20],t:'s',r:['D'],cp:'No',rs:'Huge',up:'Water pump around 100–120k',dd:'$500–900',note:'Biggest back seat on the list; large car.'},
+{id:'es350',n:'Lexus ES350',y:'2013–18',b:'Lexus',d:'FWD',hp:268,tq:248,z:[6.5,7.0],m:[21,31],p:[13,22],t:'s',r:['D'],cp:'No',rs:'Big',up:'Water pump around 100–120k',dd:'$500–900',note:'Camry V6 with a nicer cabin; may read as a mom car.'},
+{id:'gs350',n:'Lexus GS350 (RWD)',y:'2013–15',b:'Lexus',d:'RWD',hp:306,tq:277,z:[5.6,5.9],m:[19,28],p:[15,22],t:'g',r:['F'],cp:'No',rs:'Normal',up:'Normal Lexus upkeep; integrated radio fights a head unit swap',dd:'Varies',note:'Rear-drive Toyota engineering; tighter back seat.'},
+{id:'m6turbo',n:'Mazda6 Turbo, GT Reserve or Signature',y:'2018–21',b:'Mazda',d:'FWD',hp:250,tq:320,z:[6.2,6.6],m:[23,31],p:[15,22],t:'g',r:['D'],cp:'Verify',rs:'Big',up:'On-time oil changes; no coolant loss',dd:'Varies',note:'Best interior here; 250 hp needs premium fuel (227 on regular).'},
+{id:'m6v6',n:'Mazda6 s Grand Touring 3.7 V6',y:'2009–13',b:'Mazda',d:'FWD',hp:272,tq:269,z:[6.0,6.4],m:[17,25],p:[6,9],t:'c',r:['A'],cp:'No',rs:'Normal',up:'Internal water pump replaced, with receipts',dd:'$1,500–2,500',note:'Quick and cheap, but only with the pump job done.'},
+{id:'legacy',n:'Subaru Legacy 3.6R Limited',y:'2015–19',b:'Subaru',d:'AWD',hp:256,tq:247,z:[6.2,6.6],m:[20,29],p:[12,18],t:'g',r:['D'],cp:'2017+',rs:'Big',up:'CVT fluid changed by ~60k',dd:'$200–400',note:'AWD flat-six; the CVT feels less punchy than the numbers.'},
+{id:'impala16',n:'Chevy Impala LTZ or Premier 3.6',y:'2016–20',b:'Chevrolet',d:'FWD',hp:305,tq:264,z:[6.3,6.8],m:[19,29],p:[10,17],t:'s',r:['D'],cp:'Factory',rs:'Huge',up:'On-time oil changes; no timing chain rattle or codes',dd:'$1,500–3,000 if chains go',note:'Best value outside Toyota and Honda; long car.'},
+{id:'impala14',n:'Chevy Impala LTZ 3.6',y:'2014–15',b:'Chevrolet',d:'FWD',hp:305,tq:264,z:[6.3,6.8],m:[19,29],p:[8,12],t:'g',r:['A'],cp:'No',rs:'Huge',up:'On-time oil changes; no timing chain rattle or codes',dd:'$1,500–3,000 if chains go',note:'Same car without CarPlay; good Path A value.'},
+{id:'malibu',n:'Chevy Malibu Premier 2.0T',y:'2016–18',b:'Chevrolet',d:'FWD',hp:250,tq:260,z:[5.8,6.3],m:[22,32],p:[11,16],t:'g',r:['D'],cp:'Factory',rs:'Big',up:'On-time oil changes; timing chain health at 80k+',dd:'$1,800–3,500',note:'Accord-sized and punchy; middling long-term reputation.'},
+{id:'regal14',n:'Buick Regal Turbo or GS',y:'2014–17',b:'Buick',d:'FWD/AWD',hp:259,tq:295,z:[6.2,6.7],m:[21,30],p:[9,16],t:'c',r:['A','D'],cp:'Some years',rs:'Normal',up:'Timing chain service near 80–130k; 6-speed shift quality',dd:'$1,800–3,500',note:'Strong low-end torque; AWD available.'},
+{id:'regal11',n:'Buick Regal Turbo',y:'2011–13',b:'Buick',d:'FWD',hp:220,tq:258,z:[7.0,7.5],m:[20,31],p:[6,10],t:'c',r:['A'],cp:'No',rs:'Normal',up:'Low miles, oil-change records, quiet cold start',dd:'$1,800–3,500',note:'The car you found; fair at $7–8k with records.'},
+{id:'regalsb',n:'Buick Regal Sportback 2.0T',y:'2018–20',b:'Buick',d:'FWD',hp:250,tq:260,z:[6.3,6.8],m:[22,32],p:[13,18],t:'g',r:['D'],cp:'Factory',rs:'Normal',h:true,fl:'Opel-built',up:'On-time oil changes; check body parts availability',dd:'Varies',note:'A real liftback; Buick dropped the Regal after 2020.'},
+{id:'regalgs',n:'Buick Regal GS',y:'2018–20',b:'Buick',d:'AWD',hp:310,tq:282,z:[5.7,6.1],m:[19,27],p:[17,24],t:'g',r:['F'],cp:'Factory',rs:'Normal',h:true,fl:'Opel-built',up:'AWD service; rare parts',dd:'Varies',note:'310 hp V6, AWD, liftback: the rule-breaker pick.'},
+{id:'lacrosse',n:'Buick LaCrosse 3.6',y:'2017–19',b:'Buick',d:'FWD',hp:310,tq:282,z:[5.9,6.3],m:[21,31],p:[15,22],t:'g',r:['D'],cp:'Factory',rs:'Big',up:'On-time oil changes',dd:'Varies',note:'Fast and quiet; reads older.'},
+{id:'cts',n:'Cadillac CTS 3.6 (RWD)',y:'2014–19',b:'Cadillac',d:'RWD',hp:321,tq:275,z:[5.7,6.1],m:[19,29],p:[14,22],t:'c',r:['F'],cp:'2016+',rs:'Normal',up:'Working CUE touchscreen; on-time oil changes',dd:'$500–1,500 screen',note:'The only rear-drive daily near budget; pricier parts.'},
+{id:'g8',n:'Pontiac G8 GT',y:'2008–09',b:'Pontiac',d:'RWD',hp:361,tq:385,z:[5.2,5.5],m:[15,24],p:[13,22],t:'c',r:['F'],cp:'No',rs:'Big',up:'Lifter replacement or AFM delete documented',dd:'$2,500–4,000',note:'The Camaro\'s personality with four doors.'},
+{id:'fusion',n:'Ford Fusion Titanium 2.0T',y:'2017–20',b:'Ford',d:'FWD',hp:245,tq:275,z:[6.8,7.2],m:[22,31],p:[11,17],t:'g',r:['D'],cp:'Factory',rs:'Big',up:'No coolant loss or misfire history',dd:'Varies',note:'Comfortable and loaded; the slowest turbo here.'},
+{id:'fusionsport',n:'Ford Fusion Sport',y:'2017–19',b:'Ford',d:'AWD',hp:325,tq:380,z:[5.1,5.4],m:[17,26],p:[14,20],t:'c',r:['F'],cp:'Factory',rs:'Big',up:'Clean records; stock tune; healthy turbos',dd:'$1,500–3,000',note:'Sleeper fast family sedan.'},
+{id:'sho',n:'Ford Taurus SHO',y:'2013–19',b:'Ford',d:'AWD',hp:365,tq:350,z:[5.2,5.6],m:[17,24],p:[12,20],t:'c',r:['F'],cp:'2016+',rs:'Big',up:'Internal water pump replaced, or budget it',dd:'$1,500–3,000',note:'Very large; huge power for the money.'},
+{id:'mkz',n:'Lincoln MKZ 3.0T AWD',y:'2017–20',b:'Lincoln',d:'AWD',hp:400,tq:400,z:[5.0,5.4],m:[17,26],p:[18,26],t:'c',r:['F'],cp:'Factory',rs:'Normal',up:'Full records; stock tune',dd:'Varies',note:'400 hp luxury sedan; over budget.'},
+{id:'genesis',n:'Hyundai Genesis 3.8 (RWD)',y:'2013–14',b:'Hyundai',d:'RWD',hp:333,tq:291,z:[5.7,6.1],m:[18,28],p:[8,12],t:'g',r:['A','F'],cp:'No',rs:'Big',up:'Check for trunk leaks and cold chain rattle; skip 2012',dd:'$500–2,000',note:'Most power per dollar on the list.'},
+{id:'g80',n:'Genesis G80 3.8',y:'2017–20',b:'Genesis',d:'RWD/AWD',hp:311,tq:293,z:[6.0,6.4],m:[18,26],p:[18,26],t:'g',r:['D','F'],cp:'Factory',rs:'Big',up:'On-time oil changes',dd:'Varies',note:'Plush rear-drive sedan; over budget.'},
+{id:'cadenza',n:'Kia Cadenza Limited',y:'2017–20',b:'Kia',d:'FWD',hp:290,tq:253,z:[6.2,6.6],m:[20,28],p:[14,20],t:'g',r:['D'],cp:'Factory',rs:'Big',up:'On-time oil changes',dd:'Varies',note:'Sleeper value; plush and quiet.'},
+{id:'stinger2',n:'Kia Stinger 2.0T',y:'2018–21',b:'Kia',d:'RWD',hp:255,tq:260,z:[6.0,6.6],m:[22,29],p:[16,22],t:'g',r:['F'],cp:'Factory',rs:'Normal',h:true,up:'On-time oil changes',dd:'Varies',note:'Rear-drive liftback without the twin-turbo cost.'},
+{id:'stingergt',n:'Kia Stinger GT',y:'2018–21',b:'Kia',d:'RWD/AWD',hp:365,tq:376,z:[4.6,5.0],m:[19,25],p:[20,28],t:'g',r:['F'],cp:'Factory',rs:'Normal',h:true,up:'On-time oil changes; stock tune',dd:'Varies',note:'Fastest car here; over budget.'},
+{id:'optima',n:'Kia Optima SX or Hyundai Sonata 2.0T',y:'2015–20',b:'Kia',d:'FWD',hp:245,tq:260,z:[6.2,6.8],m:[22,32],p:[10,16],t:'c',r:['D'],cp:'2016+',rs:'Big',up:'Engine recall work done; coverage confirmed with a dealer',dd:'Dealer matter',note:'Cheap and quick; engine recall history.'}
+];
+const REF={mazda3:{n:'Your Mazda3 S',hp:160,tq:150,z:[7.6,8.0],m:[22,29],d:'FWD',rs:'Small',cp:'No'},camaro:{n:'Your Camaro Z28',hp:275,tq:325,z:[5.8,6.2],m:[17,25],d:'RWD',rs:'Tiny',cp:'No'}};
+const ROLES={
+  A:{name:'Path A daily',desc:'A cheap V6 daily beside a fixed Camaro. Aim near $8k.'},
+  D:{name:'Path D daily',desc:'One sensible, quick car after selling both. Roughly $10–17k.'},
+  F:{name:'Fun one-car',desc:'Replaces both cars with real speed and a usable back seat.'}
+};
+const TIER={s:'Strong buy',g:'Good buy',c:'Conditional'};
+const VIEWS=[['roles','By role'],['speed','Speed'],['map','Price vs speed'],['compare','Compare'],['table','Table'],['upkeep','Upkeep']];
+const S={view:'roles',role:'all',max:28,drive:'any',cond:true,hatch:false,cp:false,sort:{k:'z',dir:1},cmp:['accord16','camry15','genesis']};
+
+const mid=a=>(a[0]+a[1])/2;
+const money=p=>`$${p[0]}–${p[1]}k`;
+const sec=z=>`${z[0].toFixed(1)}–${z[1].toFixed(1)}`;
+const byId=id=>C.find(c=>c.id===id);
+function pass(c){
+  if(S.role!=='all'&&!c.r.includes(S.role))return false;
+  if(c.p[0]>S.max)return false;
+  if(S.drive!=='any'&&!c.d.includes(S.drive))return false;
+  if(!S.cond&&c.t==='c')return false;
+  if(S.hatch&&!c.h)return false;
+  if(S.cp&&c.cp!=='Factory')return false;
+  return true;
+}
+const list=()=>C.filter(pass);
+const tierOrder={s:0,g:1,c:2};
+function stats(L){
+  if(!L.length)return null;
+  const zs=L.map(c=>mid(c.z)).sort((a,b)=>a-b);
+  const med=zs.length%2?zs[(zs.length-1)/2]:(zs[zs.length/2-1]+zs[zs.length/2])/2;
+  const fast=L.reduce((a,c)=>c.z[0]<a.z[0]?c:a);
+  const eco=L.reduce((a,c)=>c.m[1]>a.m[1]?c:a);
+  const lo=Math.min(...L.map(c=>c.p[0])),hi=Math.max(...L.map(c=>c.p[1]));
+  const hp=Math.round(L.reduce((s,c)=>s+c.hp,0)/L.length);
+  return {n:L.length,med,fast,eco,lo,hi,hp};
+}
+function flags(c){
+  let f='';
+  if(c.h)f+='<span class="flag">Liftback</span>';
+  if(c.fl)f+=`<span class="flag">${c.fl}</span>`;
+  if(c.cp==='Factory')f+='<span class="flag">CarPlay</span>';
+  return f;
+}
+function row(c){
+  return `<button class="row" data-id="${c.id}"><span class="dot t-${c.t}" title="${TIER[c.t]}"></span>
+  <span><span class="nm">${c.n}</span><br><span class="yr">${c.y} · ${c.d}</span>${flags(c)}</span>
+  <span class="num"><b>${sec(c.z)} s</b><br>${money(c.p)}</span></button>`;
+}
+const legend=`<div class="legend"><span><i class="dot t-s"></i>Strong buy</span><span><i class="dot t-g"></i>Good buy</span><span><i class="dot t-c"></i>Conditional on a repair or records</span></div>`;
+
+function vRoles(){
+  const keys=S.role==='all'?['A','D','F']:[S.role];
+  let h=legend+'<div class="roles">';
+  for(const k of keys){
+    const L=C.filter(c=>c.r.includes(k)&&pass({...c,r:[k]})&&(S.role==='all'||true)).sort((a,b)=>tierOrder[a.t]-tierOrder[b.t]||mid(a.z)-mid(b.z));
+    const st=stats(L);
+    h+=`<section class="role"><h2>${ROLES[k].name}</h2><p class="d">${ROLES[k].desc}</p>`;
+    if(!st){h+='<p class="empty">No cars match these filters. Raise the price limit or include conditional picks.</p></section>';continue;}
+    h+=`<dl class="stats">
+      <div><dt>Cars</dt><dd>${st.n}</dd></div>
+      <div><dt>Price span</dt><dd>$${st.lo}–${st.hi}k</dd></div>
+      <div><dt>Typical 0–60</dt><dd>${st.med.toFixed(1)} s</dd></div>
+      <div><dt>Average power</dt><dd>${st.hp} hp</dd></div>
+      <div><dt>Fastest</dt><dd>${st.fast.n.replace(/ \(.*\)/,'').split(',')[0]}</dd></div>
+      <div><dt>Best highway mpg</dt><dd>${st.eco.m[1]} mpg</dd></div></dl>`;
+    h+=L.map(row).join('')+'</section>';
+  }
+  return h+'</div>';
+}
+const LO=4.5,HI=8.0,pct=v=>Math.max(0,Math.min(100,(v-LO)/(HI-LO)*100));
+function vSpeed(){
+  const L=list().sort((a,b)=>a.z[0]-b.z[0]);
+  if(!L.length)return '<p class="empty">No cars match these filters.</p>';
+  const ticks=[];for(let v=LO;v<=HI+.001;v+=.5)ticks.push(`<span>${v.toFixed(1)}</span>`);
+  const col={s:'var(--teal)',g:'var(--amber)',c:'var(--red)'};
+  let h=`<div class="panel"><h2>0–60 times, fastest first</h2><p class="d">Bars show the published range for each car. The purple line is your Mazda3 (about 7.8 s); the dark line is your Camaro (about 6.0 s).</p>${legend}
+  <div class="axis"><span class="sp"></span><div class="ticks">${ticks.join('')}</div></div>`;
+  for(const c of L){
+    h+=`<button class="srow" data-id="${c.id}"><span class="lab">${c.n} <small>${c.y} · ${c.hp} hp</small></span>
+    <span class="track"><span class="mark m3" style="left:${pct(7.8)}%"></span><span class="mark cam" style="left:${pct(6.0)}%"></span>
+    <span class="bar" style="left:${pct(c.z[0])}%;width:${Math.max(1.5,pct(c.z[1])-pct(c.z[0]))}%;background:${col[c.t]}"></span></span></button>`;
+  }
+  return h+'</div>';
+}
+function vMap(){
+  const L=list();
+  if(!L.length)return '<p class="empty">No cars match these filters.</p>';
+  const W=660,H=400,pl=46,pr=16,pt=16,pb=40,x0=5,x1=28,y0=4.5,y1=8;
+  const X=v=>pl+(v-x0)/(x1-x0)*(W-pl-pr),Y=v=>pt+(v-y0)/(y1-y0)*(H-pt-pb);
+  const col={s:'var(--teal)',g:'var(--amber)',c:'var(--red)'};
+  let g='';
+  for(let v=5;v<=28;v+=5)g+=`<line class="grid" x1="${X(v)}" x2="${X(v)}" y1="${pt}" y2="${H-pb}"/><text x="${X(v)}" y="${H-pb+16}" text-anchor="middle">$${v}k</text>`;
+  for(let v=4.5;v<=8.001;v+=.5)g+=`<line class="grid" x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${pl-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+  g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(7.8)}" y2="${Y(7.8)}" stroke="var(--ref)" stroke-width="2" stroke-dasharray="5 4"/><text x="${W-pr-4}" y="${Y(7.8)-6}" text-anchor="end" style="fill:var(--ref)">Your Mazda3</text>`;
+  g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(6.0)}" y2="${Y(6.0)}" stroke="var(--ink)" stroke-opacity=".5" stroke-width="2" stroke-dasharray="5 4"/><text x="${W-pr-4}" y="${Y(6.0)-6}" text-anchor="end">Your Camaro</text>`;
+  g+=`<text x="${pl+6}" y="${pt+14}">Faster and cheaper</text>`;
+  g+=`<text x="${(W+pl)/2}" y="${H-6}" text-anchor="middle">Price (middle of range)</text>`;
+  g+=`<text transform="translate(12 ${(H-pb+pt)/2}) rotate(-90)" text-anchor="middle">0–60 seconds</text>`;
+  for(const c of L){const cx=X(mid(c.p)),cy=Y(mid(c.z));
+    g+=`<line x1="${X(c.p[0])}" x2="${X(c.p[1])}" y1="${cy}" y2="${cy}" stroke="${col[c.t]}" stroke-opacity=".35" stroke-width="2"/>`;
+    g+=`<circle data-id="${c.id}" cx="${cx}" cy="${cy}" r="7" fill="${col[c.t]}" tabindex="0"><title>${c.n} ${c.y}: ${money(c.p)}, ${sec(c.z)} s</title></circle>`;}
+  return `<div class="panel"><h2>Price against speed</h2><p class="d">Up and left is faster for less money. Faint lines show each car's price range. Tap a dot for details.</p>${legend}<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Scatter of price against 0 to 60 time">${g}</svg></div>`;
+}
+function vCompare(){
+  const opts=sel=>C.map(c=>`<option value="${c.id}"${c.id===sel?' selected':''}>${c.n} ${c.y}</option>`).join('');
+  let h=`<div class="panel"><h2>Side by side</h2><p class="d">Pick three cars; your current two sit on the right for reference. Teal marks the best of the three.</p><div class="cmpsel">`;
+  S.cmp.forEach((id,i)=>h+=`<select data-cmp="${i}" aria-label="Car ${i+1}">${opts(id)}</select>`);
+  h+='</div>';
+  const P=S.cmp.map(byId);
+  const rows=[
+    ['Price',c=>c.p?money(c.p):'Owned',c=>c.p?-mid(c.p):null],
+    ['Horsepower',c=>c.hp+' hp',c=>c.hp],
+    ['Torque',c=>c.tq+' lb-ft',c=>c.tq],
+    ['0–60',c=>sec(c.z)+' s',c=>-mid(c.z)],
+    ['MPG city/hwy',c=>c.m.join('/'),c=>c.m[1]],
+    ['Drive',c=>c.d,null],
+    ['Back seat',c=>c.rs,null],
+    ['CarPlay',c=>c.cp,null],
+    ['Verdict',c=>c.t?TIER[c.t]:'',null],
+    ['Upkeep proof',c=>c.up||'',null],
+    ['If missing',c=>c.dd||'',null]
+  ];
+  h+=`<div class="tbl"><table><thead><tr><th></th>${P.map(c=>`<th>${c.n}<br><span class="yr">${c.y}</span></th>`).join('')}<th>${REF.mazda3.n}</th><th>${REF.camaro.n}</th></tr></thead><tbody>`;
+  for(const [lab,f,score] of rows){
+    let best=null;if(score){const vals=P.map(score);best=Math.max(...vals);}
+    h+=`<tr><th>${lab}</th>${P.map(c=>`<td${score&&score(c)===best?' class="best"':''}>${f(c)}</td>`).join('')}<td>${f(REF.mazda3)}</td><td>${f(REF.camaro)}</td></tr>`;
+  }
+  return h+'</tbody></table></div></div>';
+}
+function vTable(){
+  const L=list();
+  if(!L.length)return '<p class="empty">No cars match these filters.</p>';
+  const cols=[['n','Car',c=>c.n],['p','Price',c=>mid(c.p)],['hp','hp',c=>c.hp],['tq','lb-ft',c=>c.tq],['z','0–60',c=>mid(c.z)],['m','Hwy mpg',c=>c.m[1]],['d','Drive',c=>c.d],['rs','Back seat',c=>c.rs],['cp','CarPlay',c=>c.cp],['t','Verdict',c=>tierOrder[c.t]]];
+  const k=cols.find(x=>x[0]===S.sort.k);
+  L.sort((a,b)=>{const A=k[2](a),B=k[2](b);return (A>B?1:A<B?-1:0)*S.sort.dir;});
+  let h=`<div class="panel"><h2>Every car</h2><p class="d">Tap a column to sort; tap a name for details.</p><div class="tbl"><table><thead><tr>${cols.map(c=>`<th><button data-sort="${c[0]}">${c[1]}${S.sort.k===c[0]?(S.sort.dir>0?' ▲':' ▼'):''}</button></th>`).join('')}</tr></thead><tbody>`;
+  for(const c of L)h+=`<tr><td><button class="lnk" data-id="${c.id}">${c.n}</button><br><span class="yr">${c.y}</span></td><td>${money(c.p)}</td><td>${c.hp}</td><td>${c.tq}</td><td>${sec(c.z)}</td><td>${c.m[1]}</td><td>${c.d}</td><td>${c.rs}</td><td>${c.cp}</td><td><span class="dot t-${c.t}"></span> ${TIER[c.t]}</td></tr>`;
+  return h+'</tbody></table></div></div>';
+}
+function vUpkeep(){
+  const L=list().sort((a,b)=>tierOrder[b.t]-tierOrder[a.t]);
+  if(!L.length)return '<p class="empty">No cars match these filters.</p>';
+  return `<p class="sub">Ask for the proof; if it's missing, take the estimate off your offer. Conditional picks come first because their proof matters most.</p><div class="cards">${L.map(c=>`<article class="card"><h3><span class="dot t-${c.t}"></span> ${c.n}</h3><span class="yr">${c.y} · ${TIER[c.t]}</span><dl><dt>Proof to ask for</dt><dd>${c.up}</dd><dt>If missing, budget</dt><dd>${c.dd}</dd></dl></article>`).join('')}</div>`;
+}
+
+function filtersHTML(){
+  const seg=(key,items)=>`<span class="seg" role="group">${items.map(([v,l])=>`<button data-f="${key}" data-v="${v}" class="${S[key]===v?'on':''}" aria-pressed="${S[key]===v}">${l}</button>`).join('')}</span>`;
+  return `${seg('role',[['all','All jobs'],['A','Path A daily'],['D','Path D daily'],['F','Fun one-car']])}
+  ${seg('drive',[['any','Any drive'],['FWD','FWD'],['RWD','RWD'],['AWD','AWD']])}
+  <label class="tog">Starts under <input type="range" id="max" min="6" max="28" step="1" value="${S.max}" aria-label="Maximum starting price"> <b>$${S.max}k</b></label>
+  <label class="tog"><input type="checkbox" id="cond" ${S.cond?'checked':''}> Show conditional picks</label>
+  <label class="tog"><input type="checkbox" id="hatch" ${S.hatch?'checked':''}> Liftbacks only</label>
+  <label class="tog"><input type="checkbox" id="cp" ${S.cp?'checked':''}> Factory CarPlay only</label>`;
+}
+function render(){
+  document.getElementById('sub').textContent=`${C.length} cars judged on one assumption: you buy one with records. Switch views to see the same list by job, by speed, by value, or side by side. ${list().length} match your filters.`;
+  document.getElementById('views').innerHTML=VIEWS.map(([k,l])=>`<button role="tab" data-view="${k}" aria-selected="${S.view===k}">${l}</button>`).join('');
+  document.getElementById('filters').innerHTML=S.view==='compare'?'':filtersHTML();
+  const v={roles:vRoles,speed:vSpeed,map:vMap,compare:vCompare,table:vTable,upkeep:vUpkeep}[S.view];
+  document.getElementById('main').innerHTML=v();
+}
+function detail(id){
+  const c=byId(id);if(!c)return;
+  const roles=c.r.map(k=>ROLES[k].name).join(', ');
+  const d=document.getElementById('dlg');
+  d.innerHTML=`<button class="close" data-close>Close</button><h2>${c.n}</h2><span class="yr">${c.y} · ${c.b} · ${roles}</span>${flags(c)}
+  <dl class="kv"><div><dt>Price</dt><dd>${money(c.p)}</dd></div><div><dt>0–60</dt><dd>${sec(c.z)} s</dd></div><div><dt>Power</dt><dd>${c.hp} hp</dd></div><div><dt>Torque</dt><dd>${c.tq} lb-ft</dd></div><div><dt>MPG</dt><dd>${c.m.join('/')}</dd></div><div><dt>Drive</dt><dd>${c.d}</dd></div><div><dt>Back seat</dt><dd>${c.rs}</dd></div><div><dt>CarPlay</dt><dd>${c.cp}</dd></div></dl>
+  <p><span class="dot t-${c.t}"></span> <b>${TIER[c.t]}.</b> ${c.note}</p>
+  <p><b>Proof to ask for:</b> ${c.up}<br><b>If missing, budget:</b> ${c.dd}</p>
+  <p class="yr">Versus your Mazda3: ${(mid(REF.mazda3.z)-mid(c.z)).toFixed(1)} s quicker to 60. Versus your Camaro: ${(mid(c.z)-mid(REF.camaro.z))>0?(mid(c.z)-mid(REF.camaro.z)).toFixed(1)+' s slower':(mid(REF.camaro.z)-mid(c.z)).toFixed(1)+' s quicker'}.</p>`;
+  if(d.showModal)d.showModal();else d.setAttribute('open','');
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-view],[data-f],[data-id],[data-sort],[data-close]');
+  if(!t)return;
+  if(t.dataset.view){S.view=t.dataset.view;render();}
+  else if(t.dataset.f){S[t.dataset.f]=t.dataset.v;render();}
+  else if(t.dataset.sort){const k=t.dataset.sort;S.sort=S.sort.k===k?{k,dir:-S.sort.dir}:{k,dir:1};render();}
+  else if(t.hasAttribute('data-close')){document.getElementById('dlg').close();}
+  else if(t.dataset.id){detail(t.dataset.id);}
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('circle[data-id]')){e.preventDefault();detail(e.target.dataset.id);}});
+document.addEventListener('input',e=>{
+  if(e.target.id==='max'){
+    S.max=+e.target.value;
+    e.target.nextElementSibling.textContent=`$${S.max}k`;
+    const v={roles:vRoles,speed:vSpeed,map:vMap,compare:vCompare,table:vTable,upkeep:vUpkeep}[S.view];
+    document.getElementById('main').innerHTML=v();
+  }
+});
+document.addEventListener('change',e=>{
+  if(['cond','hatch','cp'].includes(e.target.id)){S[e.target.id]=e.target.checked;render();}
+  if(e.target.dataset.cmp!==undefined){S.cmp[+e.target.dataset.cmp]=e.target.value;render();}
+});
+document.getElementById('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close();});
+render();
+</script>
+</body>
+</html>

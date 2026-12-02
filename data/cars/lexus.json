@@ -1,0 +1,66 @@
+[
+  {
+    "id": "es350",
+    "make": "Lexus",
+    "model": "ES",
+    "gen": "XV60",
+    "name": "Lexus ES350",
+    "years": [2013, 2018],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 268,
+        "tq": 248,
+        "drive": ["FWD"],
+        "z60": [6.5, 7],
+        "mpg": [21, 31]
+      }
+    ],
+    "price": [13, 22],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "Water pump around 100–120k",
+    "deduct": "$500–900",
+    "note": "Camry V6 with a nicer cabin; may read as a mom car.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "gs350",
+    "make": "Lexus",
+    "model": "GS",
+    "gen": "L10",
+    "name": "Lexus GS350 (RWD)",
+    "years": [2013, 2015],
+    "body": ["sedan"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "3.5 V6",
+        "hp": 306,
+        "tq": 277,
+        "drive": ["RWD"],
+        "z60": [5.6, 5.9],
+        "mpg": [19, 28]
+      }
+    ],
+    "price": [15, 22],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "Normal Lexus upkeep; integrated radio fights a head unit swap",
+    "deduct": "Varies",
+    "note": "Rear-drive Toyota engineering; tighter back seat.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  }
+]

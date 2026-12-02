@@ -1,0 +1,3246 @@
+{
+  "source": "https://api.nhtsa.gov",
+  "pulled": "2026-10-11",
+  "maxWindowYears": 5,
+  "models": {
+    "Buick|Regal": {
+      "cars": ["regal14", "regal11", "regalsb", "regalgs"],
+      "window": 5,
+      "years": {
+        "2011": {
+          "names": ["REGAL"],
+          "complaints": 280,
+          "inWindow": 65,
+          "score": 64,
+          "severe": 19,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 108],
+            ["ELECTRICAL SYSTEM", 75],
+            ["POWER TRAIN", 39]
+          ],
+          "safety": [
+            {
+              "desc": "2011 Buick Regal 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2011 Buick Regal 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.72
+        },
+        "2012": {
+          "names": ["REGAL"],
+          "complaints": 92,
+          "inWindow": 19,
+          "score": 18.5,
+          "severe": 6,
+          "recalls": 7,
+          "top": [
+            ["EXTERIOR LIGHTING", 33],
+            ["ENGINE", 21],
+            ["ELECTRICAL SYSTEM", 18]
+          ],
+          "safety": [
+            {
+              "desc": "2012 Buick Regal 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2012 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.79
+        },
+        "2013": {
+          "names": ["REGAL"],
+          "complaints": 91,
+          "inWindow": 18,
+          "score": 30,
+          "severe": 9,
+          "recalls": 6,
+          "top": [
+            ["EXTERIOR LIGHTING", 37],
+            ["ELECTRICAL SYSTEM", 36],
+            ["POWER TRAIN", 9]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.28
+        },
+        "2014": {
+          "names": ["REGAL"],
+          "complaints": 38,
+          "inWindow": 19,
+          "score": 23.5,
+          "severe": 2,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 9],
+            ["POWER TRAIN", 6],
+            ["ELECTRICAL SYSTEM", 6]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Buick Regal 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2014 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2015": {
+          "names": ["REGAL"],
+          "complaints": 33,
+          "inWindow": 16,
+          "score": 24,
+          "severe": 3,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 9],
+            ["EXTERIOR LIGHTING", 8],
+            ["ELECTRICAL SYSTEM", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2015 Buick Regal 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.02
+        },
+        "2016": {
+          "names": ["REGAL"],
+          "complaints": 41,
+          "inWindow": 14,
+          "score": 13.5,
+          "severe": 1,
+          "recalls": 1,
+          "top": [
+            ["STEERING", 10],
+            ["EXTERIOR LIGHTING", 6],
+            ["ELECTRICAL SYSTEM", 6]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Buick Regal 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2016 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.57
+        },
+        "2017": {
+          "names": ["REGAL"],
+          "complaints": 20,
+          "inWindow": 4,
+          "score": 4,
+          "severe": 2,
+          "recalls": 0,
+          "top": [
+            ["SERVICE BRAKES", 12],
+            ["HYDRAULIC", 7],
+            ["ELECTRICAL SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Buick Regal 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2017 Buick Regal 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.17
+        },
+        "2018": {
+          "names": ["REGAL"],
+          "complaints": 19,
+          "inWindow": 13,
+          "score": 27,
+          "severe": 5,
+          "recalls": 3,
+          "top": [
+            ["SERVICE BRAKES", 8],
+            ["ENGINE", 5],
+            ["ELECTRICAL SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Buick Regal 5 HB FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.15
+        },
+        "2019": {
+          "names": ["REGAL"],
+          "complaints": 19,
+          "inWindow": 10,
+          "score": 9.5,
+          "severe": 0,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 7],
+            ["POWER TRAIN", 6],
+            ["ENGINE", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Buick Regal 5 HB FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.4
+        },
+        "2020": {
+          "names": ["REGAL"],
+          "complaints": 2,
+          "inWindow": 2,
+          "score": 2,
+          "severe": 0,
+          "recalls": 2,
+          "top": [
+            ["ELECTRICAL SYSTEM", 1],
+            ["TIRES", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Buick Regal 5 HB FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.09
+        }
+      }
+    },
+    "Buick|LaCrosse": {
+      "cars": ["lacrosse"],
+      "window": 5,
+      "years": {
+        "2017": {
+          "names": ["LACROSSE"],
+          "complaints": 36,
+          "inWindow": 20,
+          "score": 20,
+          "severe": 0,
+          "recalls": 2,
+          "top": [
+            ["ELECTRICAL SYSTEM", 11],
+            ["POWER TRAIN", 9],
+            ["ENGINE", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Buick LaCrosse 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2017 Buick LaCrosse 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 4
+        },
+        "2018": {
+          "names": ["LACROSSE"],
+          "complaints": 12,
+          "inWindow": 5,
+          "score": 5,
+          "severe": 0,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 5],
+            ["ENGINE", 4],
+            ["POWER TRAIN", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Buick LaCrosse 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2018 Buick LaCrosse 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2019": {
+          "names": ["LACROSSE"],
+          "complaints": 6,
+          "inWindow": 3,
+          "score": 3,
+          "severe": 0,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 3],
+            ["FUEL/PROPULSION SYSTEM", 1],
+            ["ELECTRICAL SYSTEM", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Buick LaCrosse 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2019 Buick LaCrosse 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.6
+        }
+      }
+    },
+    "Cadillac|CTS": {
+      "cars": ["cts"],
+      "window": 5,
+      "years": {
+        "2014": {
+          "names": ["CTS"],
+          "complaints": 146,
+          "inWindow": 36,
+          "score": 38.5,
+          "severe": 5,
+          "recalls": 6,
+          "top": [
+            ["POWER TRAIN", 84],
+            ["SUSPENSION", 17],
+            ["STEERING", 13]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Cadillac CTS 2 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2014 Cadillac CTS 2 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2014 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2014 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2014 Cadillac CTS SW AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2014 Cadillac CTS SW RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.48
+        },
+        "2015": {
+          "names": ["CTS"],
+          "complaints": 49,
+          "inWindow": 16,
+          "score": 22.5,
+          "severe": 4,
+          "recalls": 3,
+          "top": [
+            ["POWER TRAIN", 20],
+            ["SERVICE BRAKES", 8],
+            ["SUSPENSION", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2015 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.45
+        },
+        "2016": {
+          "names": ["CTS"],
+          "complaints": 31,
+          "inWindow": 15,
+          "score": 15.5,
+          "severe": 2,
+          "recalls": 4,
+          "top": [
+            ["ELECTRICAL SYSTEM", 10],
+            ["POWER TRAIN", 9],
+            ["STEERING", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2016 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2017": {
+          "names": ["CTS"],
+          "complaints": 27,
+          "inWindow": 9,
+          "score": 10,
+          "severe": 1,
+          "recalls": 2,
+          "top": [
+            ["POWER TRAIN", 9],
+            ["STEERING", 8],
+            ["WHEELS", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2017 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.65
+        },
+        "2018": {
+          "names": ["CTS"],
+          "complaints": 8,
+          "inWindow": 4,
+          "score": 4,
+          "severe": 1,
+          "recalls": 2,
+          "top": [
+            ["POWER TRAIN", 3],
+            ["ELECTRICAL SYSTEM", 3],
+            ["AIR BAGS", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2018 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.26
+        },
+        "2019": {
+          "names": ["CTS"],
+          "complaints": 10,
+          "inWindow": 6,
+          "score": 6,
+          "severe": 0,
+          "recalls": 0,
+          "top": [
+            ["POWER TRAIN", 3],
+            ["ENGINE", 2],
+            ["ENGINE AND ENGINE COOLING", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Cadillac CTS 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2019 Cadillac CTS 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.39
+        }
+      }
+    },
+    "Chevrolet|Impala": {
+      "cars": ["impala16", "impala14"],
+      "window": 5,
+      "years": {
+        "2014": {
+          "names": ["IMPALA"],
+          "complaints": 636,
+          "inWindow": 252,
+          "score": 220,
+          "severe": 27,
+          "recalls": 12,
+          "top": [
+            ["ELECTRICAL SYSTEM", 221],
+            ["STEERING", 140],
+            ["ELECTRONIC STABILITY CONTROL (ESC)", 104]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.27
+        },
+        "2015": {
+          "names": ["IMPALA"],
+          "complaints": 300,
+          "inWindow": 163,
+          "score": 192.5,
+          "severe": 22,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 96],
+            ["STEERING", 44],
+            ["LANE DEPARTURE", 42]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.98
+        },
+        "2016": {
+          "names": ["IMPALA"],
+          "complaints": 111,
+          "inWindow": 77,
+          "score": 111,
+          "severe": 13,
+          "recalls": 0,
+          "top": [
+            ["ELECTRICAL SYSTEM", 30],
+            ["ENGINE", 21],
+            ["POWER TRAIN", 16]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.14
+        },
+        "2017": {
+          "names": ["IMPALA"],
+          "complaints": 116,
+          "inWindow": 81,
+          "score": 97,
+          "severe": 9,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 21],
+            ["AIR BAGS", 17],
+            ["ELECTRICAL SYSTEM", 15]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2018": {
+          "names": ["IMPALA"],
+          "complaints": 59,
+          "inWindow": 40,
+          "score": 56,
+          "severe": 6,
+          "recalls": 1,
+          "top": [
+            ["POWER TRAIN", 11],
+            ["ELECTRICAL SYSTEM", 11],
+            ["SERVICE BRAKES", 8]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.58
+        },
+        "2019": {
+          "names": ["IMPALA"],
+          "complaints": 28,
+          "inWindow": 17,
+          "score": 33,
+          "severe": 5,
+          "recalls": 1,
+          "top": [
+            ["ELECTRICAL SYSTEM", 9],
+            ["AIR BAGS", 5],
+            ["POWER TRAIN", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.34
+        },
+        "2020": {
+          "names": ["IMPALA"],
+          "complaints": 15,
+          "inWindow": 9,
+          "score": 16,
+          "severe": 3,
+          "recalls": 0,
+          "top": [
+            ["ELECTRICAL SYSTEM", 3],
+            ["STEERING", 3],
+            ["FUEL/PROPULSION SYSTEM", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Chevrolet Impala 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.16
+        }
+      }
+    },
+    "Chevrolet|Malibu": {
+      "cars": ["malibu"],
+      "window": 5,
+      "years": {
+        "2016": {
+          "names": ["MALIBU"],
+          "complaints": 861,
+          "inWindow": 508,
+          "score": 445,
+          "severe": 28,
+          "recalls": 9,
+          "top": [
+            ["ENGINE", 310],
+            ["ELECTRICAL SYSTEM", 233],
+            ["POWER TRAIN", 174]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Chevrolet Malibu 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2017": {
+          "names": ["MALIBU"],
+          "complaints": 725,
+          "inWindow": 449,
+          "score": 476.5,
+          "severe": 22,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 256],
+            ["ELECTRICAL SYSTEM", 172],
+            ["POWER TRAIN", 144]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Chevrolet Malibu 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.07
+        },
+        "2018": {
+          "names": ["MALIBU"],
+          "complaints": 700,
+          "inWindow": 448,
+          "score": 395,
+          "severe": 29,
+          "recalls": 6,
+          "top": [
+            ["ENGINE", 281],
+            ["ELECTRICAL SYSTEM", 192],
+            ["POWER TRAIN", 171]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Chevrolet Malibu 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.89
+        }
+      }
+    },
+    "Ford|Fusion": {
+      "cars": ["fusion", "fusionsport"],
+      "window": 5,
+      "years": {
+        "2017": {
+          "names": ["FUSION"],
+          "complaints": 1111,
+          "inWindow": 310,
+          "score": 325.5,
+          "severe": 47,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 395],
+            ["POWER TRAIN", 313],
+            ["ENGINE AND ENGINE COOLING", 133]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Ford Fusion 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2017 Ford Fusion 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.16
+        },
+        "2018": {
+          "names": ["FUSION"],
+          "complaints": 442,
+          "inWindow": 84,
+          "score": 90.5,
+          "severe": 10,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 205],
+            ["POWER TRAIN", 106],
+            ["ENGINE AND ENGINE COOLING", 88]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Ford Fusion 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2018 Ford Fusion 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.6
+        },
+        "2019": {
+          "names": ["FUSION"],
+          "complaints": 378,
+          "inWindow": 138,
+          "score": 151,
+          "severe": 9,
+          "recalls": 3,
+          "top": [
+            ["ENGINE", 161],
+            ["ELECTRICAL SYSTEM", 82],
+            ["POWER TRAIN", 74]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Ford Fusion 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2019 Ford Fusion 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2020": {
+          "names": ["FUSION"],
+          "complaints": 183,
+          "inWindow": 92,
+          "score": 102,
+          "severe": 13,
+          "recalls": 3,
+          "top": [
+            ["POWER TRAIN", 67],
+            ["ENGINE", 52],
+            ["ELECTRICAL SYSTEM", 38]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Ford Fusion 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2020 Ford Fusion 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.68
+        }
+      }
+    },
+    "Ford|Taurus": {
+      "cars": ["sho"],
+      "window": 5,
+      "years": {
+        "2013": {
+          "names": ["TAURUS"],
+          "complaints": 590,
+          "inWindow": 162,
+          "score": 147,
+          "severe": 31,
+          "recalls": 9,
+          "top": [
+            ["STEERING", 296],
+            ["FUEL/PROPULSION SYSTEM", 98],
+            ["ENGINE", 71]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2013 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 5.25
+        },
+        "2014": {
+          "names": ["TAURUS"],
+          "complaints": 235,
+          "inWindow": 90,
+          "score": 109,
+          "severe": 16,
+          "recalls": 5,
+          "top": [
+            ["STEERING", 67],
+            ["FUEL/PROPULSION SYSTEM", 55],
+            ["ELECTRICAL SYSTEM", 30]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2014 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 3.89
+        },
+        "2015": {
+          "names": ["TAURUS"],
+          "complaints": 279,
+          "inWindow": 101,
+          "score": 115.5,
+          "severe": 15,
+          "recalls": 6,
+          "top": [
+            ["BACK OVER PREVENTION", 60],
+            ["FUEL/PROPULSION SYSTEM", 53],
+            ["STEERING", 51]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2015 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 4.13
+        },
+        "2016": {
+          "names": ["TAURUS"],
+          "complaints": 82,
+          "inWindow": 20,
+          "score": 28,
+          "severe": 5,
+          "recalls": 4,
+          "top": [
+            ["BACK OVER PREVENTION", 26],
+            ["ENGINE", 12],
+            ["STEERING", 9]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2016 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2017": {
+          "names": ["TAURUS"],
+          "complaints": 44,
+          "inWindow": 17,
+          "score": 17.5,
+          "severe": 1,
+          "recalls": 4,
+          "top": [
+            ["ELECTRICAL SYSTEM", 11],
+            ["STRUCTURE", 7],
+            ["ENGINE", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2017 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.63
+        },
+        "2018": {
+          "names": ["TAURUS"],
+          "complaints": 50,
+          "inWindow": 11,
+          "score": 15,
+          "severe": 4,
+          "recalls": 4,
+          "top": [
+            ["BACK OVER PREVENTION", 13],
+            ["STRUCTURE", 11],
+            ["SUSPENSION", 7]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2018 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.54
+        },
+        "2019": {
+          "names": ["TAURUS"],
+          "complaints": 17,
+          "inWindow": 2,
+          "score": 7,
+          "severe": 2,
+          "recalls": 2,
+          "top": [
+            ["BACK OVER PREVENTION", 8],
+            ["LANE DEPARTURE", 2],
+            ["ENGINE AND ENGINE COOLING", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Ford Taurus 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2019 Ford Taurus 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.25
+        }
+      }
+    },
+    "Genesis|G80": {
+      "cars": ["g80"],
+      "window": 5,
+      "years": {
+        "2017": {
+          "names": ["G80"],
+          "complaints": 66,
+          "inWindow": 28,
+          "score": 35,
+          "severe": 3,
+          "recalls": 2,
+          "top": [
+            ["ELECTRICAL SYSTEM", 22],
+            ["ENGINE", 17],
+            ["POWER TRAIN", 9]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Genesis G80 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2017 Genesis G80 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2018": {
+          "names": ["G80"],
+          "complaints": 95,
+          "inWindow": 39,
+          "score": 40,
+          "severe": 8,
+          "recalls": 6,
+          "top": [
+            ["ELECTRICAL SYSTEM", 22],
+            ["STEERING", 15],
+            ["ENGINE", 11]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Genesis G80 4 DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2018 Genesis G80 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.14
+        },
+        "2019": {
+          "names": ["G80"],
+          "complaints": 27,
+          "inWindow": 9,
+          "score": 18.5,
+          "severe": 2,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 8],
+            ["ENGINE", 5],
+            ["SERVICE BRAKES", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Genesis G80 4DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2019 Genesis G80 4DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.53
+        },
+        "2020": {
+          "names": ["G80"],
+          "complaints": 1,
+          "inWindow": 0,
+          "score": 0,
+          "severe": 0,
+          "recalls": 2,
+          "top": [
+            ["POWER TRAIN", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Genesis G80 4DR RWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2020 Genesis G80 4DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0
+        }
+      }
+    },
+    "Honda|Accord": {
+      "cars": ["accord16", "accord13", "accord11", "accord18"],
+      "window": 5,
+      "years": {
+        "2011": {
+          "names": ["ACCORD"],
+          "complaints": 296,
+          "inWindow": 109,
+          "score": 139.5,
+          "severe": 44,
+          "recalls": 9,
+          "top": [
+            ["AIR BAGS", 115],
+            ["SEATS", 38],
+            ["ENGINE", 25]
+          ],
+          "safety": [
+            {
+              "desc": "2011 Honda Accord Sedan 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2011 Honda Accord 2 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.43
+        },
+        "2012": {
+          "names": ["ACCORD"],
+          "complaints": 380,
+          "inWindow": 216,
+          "score": 296,
+          "severe": 64,
+          "recalls": 8,
+          "top": [
+            ["SEATS", 64],
+            ["AIR BAGS", 58],
+            ["STEERING", 51]
+          ],
+          "safety": [
+            {
+              "desc": "2012 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2012 Honda Accord 2 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.92
+        },
+        "2013": {
+          "names": ["ACCORD"],
+          "complaints": 1423,
+          "inWindow": 596,
+          "score": 652,
+          "severe": 86,
+          "recalls": 5,
+          "top": [
+            ["STEERING", 499],
+            ["ELECTRICAL SYSTEM", 416],
+            ["ENGINE", 179]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2013 Honda Accord 2 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.02
+        },
+        "2014": {
+          "names": ["ACCORD"],
+          "complaints": 981,
+          "inWindow": 393,
+          "score": 425,
+          "severe": 70,
+          "recalls": 4,
+          "top": [
+            ["ELECTRICAL SYSTEM", 378],
+            ["ENGINE", 179],
+            ["STEERING", 142]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2014 Honda Accord 2 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.32
+        },
+        "2015": {
+          "names": ["ACCORD"],
+          "complaints": 601,
+          "inWindow": 299,
+          "score": 307.5,
+          "severe": 47,
+          "recalls": 5,
+          "top": [
+            ["ELECTRICAL SYSTEM", 237],
+            ["ENGINE", 106],
+            ["STEERING", 78]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2015 Honda Accord 2 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.95
+        },
+        "2016": {
+          "names": ["ACCORD"],
+          "complaints": 609,
+          "inWindow": 327,
+          "score": 378,
+          "severe": 41,
+          "recalls": 4,
+          "top": [
+            ["ELECTRICAL SYSTEM", 199],
+            ["EXTERIOR LIGHTING", 128],
+            ["ENGINE", 44]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2016 Honda Accord 2 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.17
+        },
+        "2017": {
+          "names": ["ACCORD"],
+          "complaints": 538,
+          "inWindow": 251,
+          "score": 323,
+          "severe": 50,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 154],
+            ["ENGINE", 62],
+            ["FUEL/PROPULSION SYSTEM", 55]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2017 Honda Accord 2 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2018": {
+          "names": ["ACCORD"],
+          "complaints": 1890,
+          "inWindow": 726,
+          "score": 727.5,
+          "severe": 55,
+          "recalls": 6,
+          "top": [
+            ["ENGINE", 557],
+            ["FORWARD COLLISION AVOIDANCE", 339],
+            ["FUEL/PROPULSION SYSTEM", 308]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Honda Accord 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.25
+        },
+        "2019": {
+          "names": ["ACCORD"],
+          "complaints": 693,
+          "inWindow": 280,
+          "score": 295.5,
+          "severe": 35,
+          "recalls": 6,
+          "top": [
+            ["ENGINE", 183],
+            ["FORWARD COLLISION AVOIDANCE", 154],
+            ["FUEL/PROPULSION SYSTEM", 113]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Honda ACCORD 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.91
+        },
+        "2020": {
+          "names": ["ACCORD"],
+          "complaints": 363,
+          "inWindow": 182,
+          "score": 209,
+          "severe": 18,
+          "recalls": 5,
+          "top": [
+            ["FORWARD COLLISION AVOIDANCE", 103],
+            ["ENGINE", 72],
+            ["SERVICE BRAKES", 57]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Honda ACCORD 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.65
+        }
+      }
+    },
+    "Hyundai|Genesis": {
+      "cars": ["genesis"],
+      "window": 5,
+      "years": {
+        "2013": {
+          "names": ["GENESIS"],
+          "complaints": 195,
+          "inWindow": 74,
+          "score": 110,
+          "severe": 22,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 66],
+            ["SERVICE BRAKES", 57],
+            ["ELECTRICAL SYSTEM", 29]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Hyundai Genesis 4 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            },
+            {
+              "desc": "2013 Hyundai Genesis 2 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            }
+          ],
+          "flag": null
+        },
+        "2014": {
+          "names": ["GENESIS"],
+          "complaints": 23,
+          "inWindow": 7,
+          "score": 16,
+          "severe": 4,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 7],
+            ["VEHICLE SPEED CONTROL", 5],
+            ["ELECTRICAL SYSTEM", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Hyundai Genesis 2 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            },
+            {
+              "desc": "2014 Hyundai Genesis 4 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            }
+          ],
+          "flag": null
+        }
+      }
+    },
+    "Kia|Cadenza": {
+      "cars": ["cadenza"],
+      "window": 5,
+      "years": {
+        "2017": {
+          "names": ["CADENZA"],
+          "complaints": 32,
+          "inWindow": 13,
+          "score": 24,
+          "severe": 5,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 11],
+            ["ELECTRICAL SYSTEM", 6],
+            ["FUEL/PROPULSION SYSTEM", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Kia Cadenza 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 12
+        },
+        "2018": {
+          "names": ["CADENZA"],
+          "complaints": 7,
+          "inWindow": 2,
+          "score": 2,
+          "severe": 0,
+          "recalls": 1,
+          "top": [
+            ["ENGINE", 5],
+            ["AIR BAGS", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Kia Cadenza 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2019": {
+          "names": ["CADENZA"],
+          "complaints": 5,
+          "inWindow": 2,
+          "score": 2,
+          "severe": 0,
+          "recalls": 1,
+          "top": [
+            ["ENGINE", 2],
+            ["TIRES", 1],
+            ["STEERING", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Kia Cadenza 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2020": {
+          "names": [],
+          "complaints": 0,
+          "inWindow": 0,
+          "score": 0,
+          "severe": 0,
+          "recalls": 0,
+          "top": [],
+          "safety": [],
+          "flag": "good",
+          "ratio": 0
+        }
+      }
+    },
+    "Kia|Stinger": {
+      "cars": ["stinger2", "stingergt"],
+      "window": 5,
+      "years": {
+        "2018": {
+          "names": ["STINGER"],
+          "complaints": 69,
+          "inWindow": 28,
+          "score": 31.5,
+          "severe": 6,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 23],
+            ["ELECTRICAL SYSTEM", 11],
+            ["FUEL/PROPULSION SYSTEM", 10]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Kia Stinger 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2018 Kia Stinger 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2019": {
+          "names": ["STINGER"],
+          "complaints": 44,
+          "inWindow": 29,
+          "score": 37,
+          "severe": 4,
+          "recalls": 3,
+          "top": [
+            ["ENGINE", 12],
+            ["SERVICE BRAKES", 11],
+            ["ELECTRICAL SYSTEM", 9]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Kia Stinger 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2019 Kia Stinger 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.17
+        },
+        "2020": {
+          "names": ["STINGER"],
+          "complaints": 16,
+          "inWindow": 10,
+          "score": 9,
+          "severe": 1,
+          "recalls": 6,
+          "top": [
+            ["FUEL/PROPULSION SYSTEM", 6],
+            ["ELECTRICAL SYSTEM", 6],
+            ["ENGINE", 5]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Kia Stinger 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2020 Kia Stinger 4 DR RWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.29
+        },
+        "2021": {
+          "names": ["STINGER"],
+          "complaints": 17,
+          "inWindow": 16,
+          "score": 17,
+          "severe": 1,
+          "recalls": 5,
+          "top": [
+            ["SERVICE BRAKES", 6],
+            ["ENGINE", 4],
+            ["FUEL/PROPULSION SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2021 Kia Stinger 4 DR RWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2021 Kia Stinger 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.54
+        }
+      }
+    },
+    "Kia|Optima": {
+      "cars": ["optima"],
+      "window": 5,
+      "years": {
+        "2015": {
+          "names": ["OPTIMA"],
+          "complaints": 1009,
+          "inWindow": 253,
+          "score": 326,
+          "severe": 105,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 622],
+            ["ELECTRICAL SYSTEM", 135],
+            ["SERVICE BRAKES", 90]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.35
+        },
+        "2016": {
+          "names": ["OPTIMA"],
+          "complaints": 757,
+          "inWindow": 175,
+          "score": 209,
+          "severe": 48,
+          "recalls": 5,
+          "top": [
+            ["ENGINE", 425],
+            ["ELECTRICAL SYSTEM", 104],
+            ["POWER TRAIN", 73]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.51
+        },
+        "2017": {
+          "names": ["OPTIMA"],
+          "complaints": 256,
+          "inWindow": 69,
+          "score": 77,
+          "severe": 13,
+          "recalls": 3,
+          "top": [
+            ["ENGINE", 164],
+            ["ELECTRICAL SYSTEM", 25],
+            ["POWER TRAIN", 21]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.56
+        },
+        "2018": {
+          "names": ["OPTIMA"],
+          "complaints": 232,
+          "inWindow": 92,
+          "score": 129,
+          "severe": 21,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 131],
+            ["ELECTRICAL SYSTEM", 33],
+            ["POWER TRAIN", 18]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.93
+        },
+        "2019": {
+          "names": ["OPTIMA"],
+          "complaints": 211,
+          "inWindow": 89,
+          "score": 138.5,
+          "severe": 26,
+          "recalls": 1,
+          "top": [
+            ["ENGINE", 91],
+            ["FORWARD COLLISION AVOIDANCE", 36],
+            ["ELECTRICAL SYSTEM", 23]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2020": {
+          "names": ["OPTIMA"],
+          "complaints": 150,
+          "inWindow": 67,
+          "score": 83,
+          "severe": 10,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 101],
+            ["POWER TRAIN", 27],
+            ["ELECTRICAL SYSTEM", 14]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Kia Optima 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.6
+        }
+      }
+    },
+    "Lexus|ES": {
+      "cars": ["es350"],
+      "window": 5,
+      "years": {
+        "2013": {
+          "names": ["ES350"],
+          "complaints": 50,
+          "inWindow": 29,
+          "score": 56,
+          "severe": 7,
+          "recalls": 1,
+          "top": [
+            ["SERVICE BRAKES", 10],
+            ["ELECTRICAL SYSTEM", 8],
+            ["VEHICLE SPEED CONTROL", 8]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.55
+        },
+        "2014": {
+          "names": ["ES350", "ES"],
+          "complaints": 32,
+          "inWindow": 17,
+          "score": 22,
+          "severe": 6,
+          "recalls": 1,
+          "top": [
+            ["ELECTRICAL SYSTEM", 9],
+            ["SERVICE BRAKES", 7],
+            ["ENGINE", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2015": {
+          "names": ["ES350", "ES"],
+          "complaints": 21,
+          "inWindow": 11,
+          "score": 12,
+          "severe": 3,
+          "recalls": 1,
+          "top": [
+            ["ELECTRICAL SYSTEM", 5],
+            ["SERVICE BRAKES", 4],
+            ["FORWARD COLLISION AVOIDANCE", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.55
+        },
+        "2016": {
+          "names": ["ES350", "ES"],
+          "complaints": 30,
+          "inWindow": 16,
+          "score": 18,
+          "severe": 3,
+          "recalls": 1,
+          "top": [
+            ["SERVICE BRAKES", 5],
+            ["ENGINE", 3],
+            ["AIR BAGS", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.82
+        },
+        "2017": {
+          "names": ["ES350", "ES"],
+          "complaints": 25,
+          "inWindow": 20,
+          "score": 41,
+          "severe": 8,
+          "recalls": 1,
+          "top": [
+            ["SERVICE BRAKES", 3],
+            ["STRUCTURE", 3],
+            ["VISIBILITY/WIPER", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.86
+        },
+        "2018": {
+          "names": ["ES350", "ES"],
+          "complaints": 10,
+          "inWindow": 4,
+          "score": 9,
+          "severe": 2,
+          "recalls": 2,
+          "top": [
+            ["VEHICLE SPEED CONTROL", 2],
+            ["STRUCTURE", 2],
+            ["SERVICE BRAKES", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Lexus ES350 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.41
+        }
+      }
+    },
+    "Lexus|GS": {
+      "cars": ["gs350"],
+      "window": 5,
+      "years": {
+        "2013": {
+          "names": ["GS350", "GS300"],
+          "complaints": 42,
+          "inWindow": 16,
+          "score": 23,
+          "severe": 8,
+          "recalls": 0,
+          "top": [
+            ["SERVICE BRAKES", 8],
+            ["STEERING", 7],
+            ["STRUCTURE", 6]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Lexus GS 350 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2013 Lexus GS350 4 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.21
+        },
+        "2014": {
+          "names": ["GS350", "GS300", "GS"],
+          "complaints": 20,
+          "inWindow": 8,
+          "score": 19,
+          "severe": 6,
+          "recalls": 0,
+          "top": [
+            ["STEERING", 5],
+            ["FUEL/PROPULSION SYSTEM", 3],
+            ["ENGINE", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Lexus GS350 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2014 Lexus GS350 4 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2015": {
+          "names": ["GS350", "GS"],
+          "complaints": 18,
+          "inWindow": 5,
+          "score": 5,
+          "severe": 2,
+          "recalls": 0,
+          "top": [
+            ["STEERING", 6],
+            ["ELECTRICAL SYSTEM", 3],
+            ["SERVICE BRAKES", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Lexus GS350 4 DR RWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            },
+            {
+              "desc": "2015 Lexus GS350 4 DR AWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.26
+        }
+      }
+    },
+    "Lincoln|MKZ": {
+      "cars": ["mkz"],
+      "window": 5,
+      "years": {
+        "2017": {
+          "names": ["MKZ"],
+          "complaints": 140,
+          "inWindow": 25,
+          "score": 30,
+          "severe": 12,
+          "recalls": 4,
+          "top": [
+            ["ENGINE", 75],
+            ["POWER TRAIN", 24],
+            ["SERVICE BRAKES", 15]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Lincoln MKZ 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2017 Lincoln MKZ 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.76
+        },
+        "2018": {
+          "names": ["MKZ"],
+          "complaints": 35,
+          "inWindow": 12,
+          "score": 17,
+          "severe": 2,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 12],
+            ["POWER TRAIN", 9],
+            ["ENGINE AND ENGINE COOLING", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Lincoln MKZ 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2018 Lincoln MKZ 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2019": {
+          "names": ["MKZ"],
+          "complaints": 21,
+          "inWindow": 3,
+          "score": 7,
+          "severe": 3,
+          "recalls": 1,
+          "top": [
+            ["ENGINE", 8],
+            ["STEERING", 3],
+            ["ELECTRICAL SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Lincoln MKZ 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2019 Lincoln MKZ 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.41
+        },
+        "2020": {
+          "names": ["MKZ"],
+          "complaints": 2,
+          "inWindow": 0,
+          "score": 0,
+          "severe": 0,
+          "recalls": 1,
+          "top": [
+            ["STEERING", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Lincoln MKZ 4 DR AWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2020 Lincoln MKZ 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0
+        }
+      }
+    },
+    "Mazda|Mazda6": {
+      "cars": ["m6turbo", "m6v6"],
+      "window": 5,
+      "years": {
+        "2009": {
+          "names": ["MAZDA6"],
+          "complaints": 386,
+          "inWindow": 46,
+          "score": 39,
+          "severe": 11,
+          "recalls": 10,
+          "top": [
+            ["STRUCTURE", 123],
+            ["SUSPENSION", 76],
+            ["AIR BAGS", 75]
+          ],
+          "safety": [
+            {
+              "desc": "2009 Mazda6 4-DR.  w/SAB",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.66
+        },
+        "2010": {
+          "names": ["MAZDA6"],
+          "complaints": 225,
+          "inWindow": 37,
+          "score": 43,
+          "severe": 7,
+          "recalls": 9,
+          "top": [
+            ["STRUCTURE", 60],
+            ["AIR BAGS", 54],
+            ["SUSPENSION", 43]
+          ],
+          "safety": [
+            {
+              "desc": "2010 Mazda6 4-DR.  w/SAB",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.83
+        },
+        "2011": {
+          "names": ["MAZDA6"],
+          "complaints": 135,
+          "inWindow": 20,
+          "score": 24,
+          "severe": 9,
+          "recalls": 6,
+          "top": [
+            ["SUSPENSION", 50],
+            ["STRUCTURE", 30],
+            ["AIR BAGS", 28]
+          ],
+          "safety": [
+            {
+              "desc": "2011 Mazda Mazda6 4 DR FWD",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.02
+        },
+        "2012": {
+          "names": ["MAZDA6"],
+          "complaints": 99,
+          "inWindow": 33,
+          "score": 35,
+          "severe": 7,
+          "recalls": 6,
+          "top": [
+            ["AIR BAGS", 30],
+            ["EXTERIOR LIGHTING", 28],
+            ["STRUCTURE", 12]
+          ],
+          "safety": [
+            {
+              "desc": "2012 Mazda Mazda6 4 DR FWD",
+              "overall": "4",
+              "front": "3",
+              "side": "4",
+              "rollover": "5"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.49
+        },
+        "2013": {
+          "names": ["MAZDA6"],
+          "complaints": 23,
+          "inWindow": 7,
+          "score": 8,
+          "severe": 2,
+          "recalls": 4,
+          "top": [
+            ["SUSPENSION", 5],
+            ["SERVICE BRAKES", 5],
+            ["AIR BAGS", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Mazda Mazda6 4 DR FWD",
+              "overall": "4",
+              "front": "3",
+              "side": "4",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.34
+        },
+        "2018": {
+          "names": ["MAZDA6"],
+          "complaints": 58,
+          "inWindow": 20,
+          "score": 23.5,
+          "severe": 2,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 32],
+            ["POWER TRAIN", 9],
+            ["FUEL/PROPULSION SYSTEM", 4]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Mazda Mazda6 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2019": {
+          "names": ["MAZDA6"],
+          "complaints": 6,
+          "inWindow": 4,
+          "score": 4,
+          "severe": 0,
+          "recalls": 1,
+          "top": [
+            ["ENGINE", 1],
+            ["FORWARD COLLISION AVOIDANCE", 1],
+            ["ELECTRICAL SYSTEM", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Mazda Mazda6 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2019 Mazda Mazda6 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.17
+        },
+        "2020": {
+          "names": ["MAZDA6"],
+          "complaints": 2,
+          "inWindow": 2,
+          "score": 2,
+          "severe": 0,
+          "recalls": 0,
+          "top": [
+            ["SERVICE BRAKES", 1],
+            ["ENGINE", 1],
+            ["STRUCTURE", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Mazda Mazda6 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.09
+        },
+        "2021": {
+          "names": ["MAZDA6"],
+          "complaints": 17,
+          "inWindow": 17,
+          "score": 17,
+          "severe": 0,
+          "recalls": 0,
+          "top": [
+            ["ENGINE", 13],
+            ["VISIBILITY/WIPER", 2],
+            ["BACK OVER PREVENTION", 1]
+          ],
+          "safety": [
+            {
+              "desc": "2021 Mazda Mazda6 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.72
+        }
+      }
+    },
+    "Pontiac|G8": {
+      "cars": ["g8"],
+      "window": 5,
+      "years": {
+        "2008": {
+          "names": ["G8"],
+          "complaints": 71,
+          "inWindow": 28,
+          "score": 24.5,
+          "severe": 3,
+          "recalls": 4,
+          "top": [
+            ["AIR BAGS", 25],
+            ["ELECTRICAL SYSTEM", 14],
+            ["SUSPENSION", 10]
+          ],
+          "safety": [
+            {
+              "desc": "2008 Pontiac G8 4-DR w/SAB",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": null
+        },
+        "2009": {
+          "names": ["G8"],
+          "complaints": 144,
+          "inWindow": 50,
+          "score": 46.5,
+          "severe": 9,
+          "recalls": 4,
+          "top": [
+            ["AIR BAGS", 69],
+            ["ELECTRICAL SYSTEM", 20],
+            ["SUSPENSION", 20]
+          ],
+          "safety": [
+            {
+              "desc": "2009 Pontiac G8 4-DR w/SAB",
+              "overall": "Not Rated",
+              "front": "Not Rated",
+              "side": "Not Rated",
+              "rollover": "Not Rated"
+            }
+          ],
+          "flag": null
+        }
+      }
+    },
+    "Subaru|Legacy": {
+      "cars": ["legacy"],
+      "window": 5,
+      "years": {
+        "2015": {
+          "names": ["LEGACY"],
+          "complaints": 160,
+          "inWindow": 101,
+          "score": 129.5,
+          "severe": 18,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 37],
+            ["VISIBILITY/WIPER", 36],
+            ["ENGINE", 23]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Subaru Legacy 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.46
+        },
+        "2016": {
+          "names": ["LEGACY"],
+          "complaints": 147,
+          "inWindow": 76,
+          "score": 85,
+          "severe": 9,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 51],
+            ["VISIBILITY/WIPER", 17],
+            ["STEERING", 16]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Subaru Legacy 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.96
+        },
+        "2017": {
+          "names": ["LEGACY"],
+          "complaints": 119,
+          "inWindow": 67,
+          "score": 88.5,
+          "severe": 11,
+          "recalls": 2,
+          "top": [
+            ["VISIBILITY/WIPER", 33],
+            ["ELECTRICAL SYSTEM", 30],
+            ["STEERING", 9]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Subaru Legacy 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2018": {
+          "names": ["LEGACY"],
+          "complaints": 117,
+          "inWindow": 69,
+          "score": 64.5,
+          "severe": 9,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 40],
+            ["VISIBILITY/WIPER", 25],
+            ["ENGINE", 10]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Subaru Legacy 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.73
+        },
+        "2019": {
+          "names": ["LEGACY"],
+          "complaints": 123,
+          "inWindow": 85,
+          "score": 88.5,
+          "severe": 3,
+          "recalls": 3,
+          "top": [
+            ["VISIBILITY/WIPER", 49],
+            ["ELECTRICAL SYSTEM", 35],
+            ["ENGINE", 6]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Subaru Legacy 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        }
+      }
+    },
+    "Toyota|Camry": {
+      "cars": ["camry12", "camry15", "camry18"],
+      "window": 5,
+      "years": {
+        "2012": {
+          "names": ["CAMRY"],
+          "complaints": 645,
+          "inWindow": 330,
+          "score": 460.5,
+          "severe": 108,
+          "recalls": 2,
+          "top": [
+            ["POWER TRAIN", 146],
+            ["AIR BAGS", 83],
+            ["VEHICLE SPEED CONTROL", 73]
+          ],
+          "safety": [
+            {
+              "desc": "2012 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.62
+        },
+        "2013": {
+          "names": ["CAMRY"],
+          "complaints": 301,
+          "inWindow": 171,
+          "score": 284,
+          "severe": 49,
+          "recalls": 2,
+          "top": [
+            ["POWER TRAIN", 67],
+            ["VEHICLE SPEED CONTROL", 38],
+            ["AIR BAGS", 37]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2014": {
+          "names": ["CAMRY"],
+          "complaints": 14,
+          "inWindow": 0,
+          "score": 0,
+          "severe": 1,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 6],
+            ["POWER TRAIN", 6],
+            ["AIR BAGS", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Toyota Camry 4 DR FWD Later Release",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            },
+            {
+              "desc": "2014 Toyota Camry 4 DR FWD Early Release",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "gap": true,
+          "flag": null
+        },
+        "2015": {
+          "names": ["CAMRY"],
+          "complaints": 271,
+          "inWindow": 167,
+          "score": 202,
+          "severe": 36,
+          "recalls": 1,
+          "top": [
+            ["STEERING", 105],
+            ["SERVICE BRAKES", 39],
+            ["POWER TRAIN", 36]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.71
+        },
+        "2016": {
+          "names": ["CAMRY"],
+          "complaints": 189,
+          "inWindow": 128,
+          "score": 200.5,
+          "severe": 44,
+          "recalls": 2,
+          "top": [
+            ["AIR BAGS", 31],
+            ["STEERING", 25],
+            ["VEHICLE SPEED CONTROL", 22]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.71
+        },
+        "2017": {
+          "names": ["CAMRY"],
+          "complaints": 148,
+          "inWindow": 100,
+          "score": 164,
+          "severe": 35,
+          "recalls": 3,
+          "top": [
+            ["AIR BAGS", 24],
+            ["ELECTRICAL SYSTEM", 23],
+            ["SERVICE BRAKES", 21]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.58
+        },
+        "2018": {
+          "names": ["CAMRY"],
+          "complaints": 747,
+          "inWindow": 479,
+          "score": 607.5,
+          "severe": 52,
+          "recalls": 8,
+          "top": [
+            ["POWER TRAIN", 198],
+            ["SERVICE BRAKES", 164],
+            ["ENGINE", 135]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 2.14
+        },
+        "2019": {
+          "names": ["CAMRY"],
+          "complaints": 397,
+          "inWindow": 242,
+          "score": 286.5,
+          "severe": 23,
+          "recalls": 6,
+          "top": [
+            ["POWER TRAIN", 113],
+            ["ENGINE", 80],
+            ["FUEL/PROPULSION SYSTEM", 64]
+          ],
+          "safety": [
+            {
+              "desc": "2019 Toyota Camry 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1.01
+        },
+        "2020": {
+          "names": ["CAMRY"],
+          "complaints": 274,
+          "inWindow": 170,
+          "score": 191,
+          "severe": 17,
+          "recalls": 3,
+          "top": [
+            ["ELECTRICAL SYSTEM", 67],
+            ["ENGINE", 60],
+            ["AIR BAGS", 48]
+          ],
+          "safety": [
+            {
+              "desc": "2020 Toyota CAMRY 4 DR AWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            },
+            {
+              "desc": "2020 Toyota CAMRY 4 DR FWD",
+              "overall": "5",
+              "front": "5",
+              "side": "5",
+              "rollover": "5"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.67
+        }
+      }
+    },
+    "Toyota|Avalon": {
+      "cars": ["avalon"],
+      "window": 5,
+      "years": {
+        "2013": {
+          "names": ["AVALON"],
+          "complaints": 160,
+          "inWindow": 105,
+          "score": 120.5,
+          "severe": 21,
+          "recalls": 4,
+          "top": [
+            ["STRUCTURE", 27],
+            ["VEHICLE SPEED CONTROL", 25],
+            ["VISIBILITY/WIPER", 21]
+          ],
+          "safety": [
+            {
+              "desc": "2013 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "avoid",
+          "ratio": 3.35
+        },
+        "2014": {
+          "names": ["AVALON"],
+          "complaints": 96,
+          "inWindow": 67,
+          "score": 70.5,
+          "severe": 9,
+          "recalls": 4,
+          "top": [
+            ["FORWARD COLLISION AVOIDANCE", 18],
+            ["STRUCTURE", 12],
+            ["ELECTRICAL SYSTEM", 11]
+          ],
+          "safety": [
+            {
+              "desc": "2014 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "watch",
+          "ratio": 1.96
+        },
+        "2015": {
+          "names": ["AVALON"],
+          "complaints": 53,
+          "inWindow": 32,
+          "score": 34,
+          "severe": 8,
+          "recalls": 2,
+          "top": [
+            ["SERVICE BRAKES", 15],
+            ["FORWARD COLLISION AVOIDANCE", 10],
+            ["AIR BAGS", 8]
+          ],
+          "safety": [
+            {
+              "desc": "2015 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.94
+        },
+        "2016": {
+          "names": ["AVALON"],
+          "complaints": 23,
+          "inWindow": 18,
+          "score": 25.5,
+          "severe": 3,
+          "recalls": 3,
+          "top": [
+            ["AIR BAGS", 4],
+            ["ENGINE", 4],
+            ["ELECTRICAL SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2016 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.71
+        },
+        "2017": {
+          "names": ["AVALON"],
+          "complaints": 14,
+          "inWindow": 12,
+          "score": 36,
+          "severe": 7,
+          "recalls": 2,
+          "top": [
+            ["ENGINE", 6],
+            ["VEHICLE SPEED CONTROL", 3],
+            ["ELECTRICAL SYSTEM", 2]
+          ],
+          "safety": [
+            {
+              "desc": "2017 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 1
+        },
+        "2018": {
+          "names": ["AVALON"],
+          "complaints": 24,
+          "inWindow": 21,
+          "score": 29,
+          "severe": 7,
+          "recalls": 2,
+          "top": [
+            ["AIR BAGS", 6],
+            ["STEERING", 4],
+            ["FUEL/PROPULSION SYSTEM", 3]
+          ],
+          "safety": [
+            {
+              "desc": "2018 Toyota Avalon 4 DR FWD",
+              "overall": "5",
+              "front": "4",
+              "side": "5",
+              "rollover": "4"
+            }
+          ],
+          "flag": "good",
+          "ratio": 0.81
+        }
+      }
+    }
+  }
+}

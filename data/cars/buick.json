@@ -1,0 +1,162 @@
+[
+  {
+    "id": "regal14",
+    "make": "Buick",
+    "model": "Regal",
+    "gen": "5th",
+    "name": "Buick Regal Turbo or GS",
+    "years": [2014, 2017],
+    "body": ["sedan"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 259,
+        "tq": 295,
+        "drive": ["FWD", "AWD"],
+        "z60": [6.2, 6.7],
+        "mpg": [21, 30]
+      }
+    ],
+    "price": [9, 16],
+    "carplay": "Some years",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Timing chain service near 80–130k; 6-speed shift quality",
+    "deduct": "$1,800–3,500",
+    "note": "Strong low-end torque; AWD available.",
+    "flags": [],
+    "presets": {
+      "mo": ["A", "D"]
+    },
+    "research": null
+  },
+  {
+    "id": "regal11",
+    "make": "Buick",
+    "model": "Regal",
+    "gen": "5th",
+    "name": "Buick Regal Turbo",
+    "years": [2011, 2013],
+    "body": ["sedan"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 220,
+        "tq": 258,
+        "drive": ["FWD"],
+        "z60": [7, 7.5],
+        "mpg": [20, 31]
+      }
+    ],
+    "price": [6, 10],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Low miles, oil-change records, quiet cold start",
+    "deduct": "$1,800–3,500",
+    "note": "The car you found; fair at $7–8k with records.",
+    "flags": [],
+    "presets": {
+      "mo": ["A"]
+    },
+    "research": null
+  },
+  {
+    "id": "regalsb",
+    "make": "Buick",
+    "model": "Regal",
+    "gen": "6th",
+    "name": "Buick Regal Sportback 2.0T",
+    "years": [2018, 2020],
+    "body": ["liftback"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 250,
+        "tq": 260,
+        "drive": ["FWD"],
+        "z60": [6.3, 6.8],
+        "mpg": [22, 32]
+      }
+    ],
+    "price": [13, 18],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes; check body parts availability",
+    "deduct": "Varies",
+    "note": "A real liftback; Buick dropped the Regal after 2020.",
+    "flags": ["Opel-built"],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "regalgs",
+    "make": "Buick",
+    "model": "Regal",
+    "gen": "6th",
+    "name": "Buick Regal GS",
+    "years": [2018, 2020],
+    "body": ["liftback"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "3.6 V6",
+        "hp": 310,
+        "tq": 282,
+        "drive": ["AWD"],
+        "z60": [5.7, 6.1],
+        "mpg": [19, 27]
+      }
+    ],
+    "price": [17, 24],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "AWD service; rare parts",
+    "deduct": "Varies",
+    "note": "310 hp V6, AWD, liftback: the rule-breaker pick.",
+    "flags": ["Opel-built"],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  },
+  {
+    "id": "lacrosse",
+    "make": "Buick",
+    "model": "LaCrosse",
+    "gen": "3rd",
+    "name": "Buick LaCrosse 3.6",
+    "years": [2017, 2019],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.6 V6",
+        "hp": 310,
+        "tq": 282,
+        "drive": ["FWD"],
+        "z60": [5.9, 6.3],
+        "mpg": [21, 31]
+      }
+    ],
+    "price": [15, 22],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes",
+    "deduct": "Varies",
+    "note": "Fast and quiet; reads older.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  }
+]

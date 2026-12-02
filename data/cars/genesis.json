@@ -1,0 +1,34 @@
+[
+  {
+    "id": "g80",
+    "make": "Genesis",
+    "model": "G80",
+    "gen": "DH",
+    "name": "Genesis G80 3.8",
+    "years": [2017, 2020],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "3.8 V6",
+        "hp": 311,
+        "tq": 293,
+        "drive": ["RWD", "AWD"],
+        "z60": [6, 6.4],
+        "mpg": [18, 26]
+      }
+    ],
+    "price": [18, 26],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes",
+    "deduct": "Varies",
+    "note": "Plush rear-drive sedan; over budget.",
+    "flags": [],
+    "presets": {
+      "mo": ["D", "F"]
+    },
+    "research": null
+  }
+]

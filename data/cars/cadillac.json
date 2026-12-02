@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cts",
+    "make": "Cadillac",
+    "model": "CTS",
+    "gen": "3rd",
+    "name": "Cadillac CTS 3.6 (RWD)",
+    "years": [2014, 2019],
+    "body": ["sedan"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "3.6 V6",
+        "hp": 321,
+        "tq": 275,
+        "drive": ["RWD"],
+        "z60": [5.7, 6.1],
+        "mpg": [19, 29]
+      }
+    ],
+    "price": [14, 22],
+    "carplay": "2016+",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Working CUE touchscreen; on-time oil changes",
+    "deduct": "$500–1,500 screen",
+    "note": "The only rear-drive daily near budget; pricier parts.",
+    "flags": [],
+    "presets": {
+      "mo": ["F"]
+    },
+    "research": null
+  }
+]

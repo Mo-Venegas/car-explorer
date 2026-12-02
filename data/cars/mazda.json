@@ -1,0 +1,68 @@
+[
+  {
+    "id": "m6turbo",
+    "make": "Mazda",
+    "model": "Mazda6",
+    "gen": "GJ",
+    "name": "Mazda6 Turbo, GT Reserve or Signature",
+    "years": [2018, 2021],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.5T I4",
+        "hp": 250,
+        "tq": 320,
+        "drive": ["FWD"],
+        "z60": [6.2, 6.6],
+        "mpg": [23, 31]
+      }
+    ],
+    "price": [15, 22],
+    "carplay": "Verify",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes; no coolant loss",
+    "deduct": "Varies",
+    "note": "Best interior here; 250 hp needs premium fuel (227 on regular).",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null,
+    "sourceNames": { "epa": ["6"] }
+  },
+  {
+    "id": "m6v6",
+    "make": "Mazda",
+    "model": "Mazda6",
+    "gen": "GH",
+    "name": "Mazda6 s Grand Touring 3.7 V6",
+    "years": [2009, 2013],
+    "body": ["sedan"],
+    "seat": "Normal",
+    "variants": [
+      {
+        "engine": "3.7 V6",
+        "hp": 272,
+        "tq": 269,
+        "drive": ["FWD"],
+        "z60": [6, 6.4],
+        "mpg": [17, 25]
+      }
+    ],
+    "price": [6, 9],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "conditional",
+    "proof": "Internal water pump replaced, with receipts",
+    "deduct": "$1,500–2,500",
+    "note": "Quick and cheap, but only with the pump job done.",
+    "flags": [],
+    "presets": {
+      "mo": ["A"]
+    },
+    "research": null,
+    "sourceNames": { "epa": ["6"] }
+  }
+]

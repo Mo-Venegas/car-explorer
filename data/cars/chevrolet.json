@@ -1,0 +1,98 @@
+[
+  {
+    "id": "impala16",
+    "make": "Chevrolet",
+    "model": "Impala",
+    "gen": "10th",
+    "name": "Chevy Impala LTZ or Premier 3.6",
+    "years": [2016, 2020],
+    "body": ["sedan"],
+    "seat": "Huge",
+    "variants": [
+      {
+        "engine": "3.6 V6",
+        "hp": 305,
+        "tq": 264,
+        "drive": ["FWD"],
+        "z60": [6.3, 6.8],
+        "mpg": [19, 29]
+      }
+    ],
+    "price": [10, 17],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "strong",
+    "proof": "On-time oil changes; no timing chain rattle or codes",
+    "deduct": "$1,500–3,000 if chains go",
+    "note": "Best value outside Toyota and Honda; long car.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  },
+  {
+    "id": "impala14",
+    "make": "Chevrolet",
+    "model": "Impala",
+    "gen": "10th",
+    "name": "Chevy Impala LTZ 3.6",
+    "years": [2014, 2015],
+    "body": ["sedan"],
+    "seat": "Huge",
+    "variants": [
+      {
+        "engine": "3.6 V6",
+        "hp": 305,
+        "tq": 264,
+        "drive": ["FWD"],
+        "z60": [6.3, 6.8],
+        "mpg": [19, 29]
+      }
+    ],
+    "price": [8, 12],
+    "carplay": "No",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes; no timing chain rattle or codes",
+    "deduct": "$1,500–3,000 if chains go",
+    "note": "Same car without CarPlay; good Path A value.",
+    "flags": [],
+    "presets": {
+      "mo": ["A"]
+    },
+    "research": null
+  },
+  {
+    "id": "malibu",
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "gen": "9th",
+    "name": "Chevy Malibu Premier 2.0T",
+    "years": [2016, 2018],
+    "body": ["sedan"],
+    "seat": "Big",
+    "variants": [
+      {
+        "engine": "2.0T I4",
+        "hp": 250,
+        "tq": 260,
+        "drive": ["FWD"],
+        "z60": [5.8, 6.3],
+        "mpg": [22, 32]
+      }
+    ],
+    "price": [11, 16],
+    "carplay": "Factory",
+    "tier": "reviewed",
+    "verdict": "good",
+    "proof": "On-time oil changes; timing chain health at 80k+",
+    "deduct": "$1,800–3,500",
+    "note": "Accord-sized and punchy; middling long-term reputation.",
+    "flags": [],
+    "presets": {
+      "mo": ["D"]
+    },
+    "research": null
+  }
+]
